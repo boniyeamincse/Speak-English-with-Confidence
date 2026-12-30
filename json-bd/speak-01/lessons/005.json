@@ -1,0 +1,419 @@
+{
+  "id": "005",
+  "objective": "Describe your personality in everyday English. Choose words that fit you, explain how you behave in different situations and give an example that helps a listener picture what you mean.",
+  "introduction": [
+    "Imagine joining a college photography club. Someone asks, “What are you like?” They want to know about your personality. “What do you like?” is a different question. It asks about your interests.",
+    "Try answering both. “I’m curious and a little quiet.” “I like taking photos of everyday life.” Then connect the two ideas. “I’m curious about people, so I often ask them about the work they do.”",
+    "If a description fits only some of the time, say when it fits. Compare “I’m quiet around new people” with “I’m quite talkative with close friends.” Both can describe the same person."
+  ],
+  "levels": {
+    "easy": [
+      {
+        "question": "What are you like?",
+        "answers": {
+          "short": "I'm quiet at first.",
+          "natural": "I’m a little quiet at first. Once I get to know someone, I love a good chat.",
+          "detailed": "I’m usually quiet when I first meet people. Once we find a shared interest, I can talk for hours, especially about photography."
+        }
+      },
+      {
+        "question": "Are you a patient person?",
+        "answers": {
+          "short": "Usually, yes.",
+          "natural": "Yes, most of the time. I can wait a long time for the right light when I’m taking photos.",
+          "detailed": "I'm patient when I'm taking photos. Once I waited nearly an hour for a patch of sunlight to reach a flower."
+        }
+      },
+      {
+        "question": "Do you like meeting new people?",
+        "answers": {
+          "short": "Yes, in small groups.",
+          "natural": "Yes, especially in small groups. I find it easier to start a conversation when we have something in common.",
+          "detailed": "I enjoy meeting people in small groups. I like to start by asking about a hobby, and I find it easier to listen when only a few people are talking."
+        }
+      }
+    ],
+    "medium": [
+      {
+        "question": "How would your friends describe you?",
+        "answers": {
+          "short": "They'd say I'm observant.",
+          "natural": "My friends say I notice little details, like the drawings in their notebooks.",
+          "detailed": "They’d probably say I’m observant. Last week, I noticed that a friend had drawn tiny birds in the corner of every page of her notebook. She laughed and said I was the first person to spot them."
+        }
+      },
+      {
+        "question": "What makes you curious?",
+        "answers": {
+          "short": "I like seeing how things work.",
+          "natural": "I love watching people repair things and finding out how they do it.",
+          "detailed": "I’m curious about how people make things. There’s a man near our college who repairs umbrellas. One day I asked how he fixes a broken frame, and he showed me the whole process."
+        }
+      },
+      {
+        "question": "Do you prefer planning things or making decisions as you go?",
+        "answers": {
+          "short": "I prefer a plan.",
+          "natural": "I like to plan the basics, but I'm happy to change things along the way.",
+          "detailed": "I usually like a plan. Before a photo walk, I check the weather and pick a meeting place. Once we’re out, though, I’m happy to change direction if someone spots something interesting."
+        }
+      }
+    ],
+    "advanced": [
+      {
+        "question": "Have you ever given someone the wrong impression?",
+        "answers": {
+          "short": "Yes, I seemed bored once.",
+          "natural": "I was quiet at my first club meeting, so someone thought I wasn't interested.",
+          "detailed": "Yes. At my first club meeting, I hardly said a word. A classmate later told me she thought I was bored. Actually, I was listening closely and trying to remember everyone’s name. Now I try to ask a question early on so people know I’m interested, even if I’m quiet."
+        }
+      },
+      {
+        "question": "Can you think of a time when you acted differently from usual?",
+        "answers": {
+          "short": "Yes, I spoke on stage once.",
+          "natural": "I'm usually behind the camera, but once I introduced a guest photographer to an audience.",
+          "detailed": "I usually stay behind the camera, but our club needed someone to introduce a guest photographer. I’d spent the morning talking to her, so I offered to do it. I told the audience how she got her first camera. Once I saw people smiling, I relaxed and even made a little joke."
+        }
+      },
+      {
+        "question": "Which part of your personality has changed since you started college?",
+        "answers": {
+          "short": "I'm more open-minded.",
+          "natural": "I've started asking people what they like about photos I don't understand.",
+          "detailed": "I’ve become more open-minded. I used to think a good photograph had to be perfectly sharp. Then a friend showed me a blurry picture of a rickshaw in the rain. I could almost feel it moving. These days, when someone likes a picture I don’t understand, I ask what they see in it."
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "Personality",
+      "meaningBn": "ব্যক্তিত্ব",
+      "definitionEn": "The way a person usually thinks, feels and behaves.",
+      "example": "How would you describe your personality?"
+    },
+    {
+      "word": "Characteristic",
+      "meaningBn": "বৈশিষ্ট্য",
+      "definitionEn": "A quality that helps describe a person or thing.",
+      "example": "Patience is a useful characteristic for a photographer."
+    },
+    {
+      "word": "Behaviour",
+      "meaningBn": "আচরণ",
+      "example": "My behaviour changes around close friends."
+    },
+    {
+      "word": "Interest",
+      "meaningBn": "আগ্রহ",
+      "example": "We have a shared interest in photography."
+    },
+    {
+      "word": "Curious",
+      "meaningBn": "কৌতূহলী",
+      "definitionEn": "Eager to find out more about something.",
+      "example": "I'm curious about the world."
+    },
+    {
+      "word": "Quiet",
+      "meaningBn": "স্বল্পভাষী",
+      "example": "I'm quiet in large groups."
+    },
+    {
+      "word": "Talkative",
+      "meaningBn": "কথা বলতে ভালোবাসেন এমন",
+      "example": "My sister is very talkative."
+    },
+    {
+      "word": "Patient",
+      "meaningBn": "ধৈর্যশীল",
+      "definitionEn": "Able to wait without getting upset.",
+      "example": "A good listener is patient."
+    },
+    {
+      "word": "Observant",
+      "meaningBn": "খুঁটিনাটি খেয়াল করেন এমন",
+      "definitionEn": "Quick to notice small details.",
+      "example": "My friends say I'm observant."
+    },
+    {
+      "word": "Describe",
+      "meaningBn": "বর্ণনা করা",
+      "example": "Can you describe your best friend?"
+    },
+    {
+      "word": "Chat",
+      "meaningBn": "খোশগল্প",
+      "example": "Let's have a chat after class."
+    },
+    {
+      "word": "Notice",
+      "meaningBn": "খেয়াল করা",
+      "example": "Did you notice the little birds?"
+    },
+    {
+      "word": "Spot",
+      "meaningBn": "দেখতে পাওয়া বা শনাক্ত করা",
+      "example": "I can spot tiny changes in a picture."
+    },
+    {
+      "word": "Repair",
+      "meaningBn": "মেরামত করা",
+      "example": "He can repair an umbrella."
+    },
+    {
+      "word": "Frame",
+      "meaningBn": "কাঠামো",
+      "example": "The frame is broken."
+    },
+    {
+      "word": "Process",
+      "meaningBn": "প্রক্রিয়া",
+      "example": "I watched the whole process."
+    },
+    {
+      "word": "Prefer",
+      "meaningBn": "বেশি পছন্দ করা",
+      "definitionEn": "To like one option more than another.",
+      "example": "I prefer small groups."
+    },
+    {
+      "word": "Decision",
+      "meaningBn": "সিদ্ধান্ত",
+      "example": "We made a decision together."
+    },
+    {
+      "word": "Direction",
+      "meaningBn": "দিক",
+      "example": "Let's walk in that direction."
+    },
+    {
+      "word": "Impression",
+      "meaningBn": "কারও সম্পর্কে ধারণা",
+      "definitionEn": "An idea you form about someone after meeting them.",
+      "example": "I got the wrong impression."
+    },
+    {
+      "word": "Bored",
+      "meaningBn": "বিরক্ত বা একঘেয়েমি বোধ করছেন এমন",
+      "example": "I wasn't bored at all."
+    },
+    {
+      "word": "Closely",
+      "meaningBn": "মনোযোগ দিয়ে",
+      "example": "I listened closely to her story."
+    },
+    {
+      "word": "Offer",
+      "meaningBn": "নিজে থেকে কিছু করার প্রস্তাব দেওয়া",
+      "example": "Should I offer to help?"
+    },
+    {
+      "word": "Audience",
+      "meaningBn": "দর্শক বা শ্রোতা",
+      "definitionEn": "The people watching or listening to a performance or talk.",
+      "example": "The audience began to laugh."
+    },
+    {
+      "word": "Relax",
+      "meaningBn": "স্বস্তি বোধ করা",
+      "example": "A friendly smile helps me relax."
+    },
+    {
+      "word": "Joke",
+      "meaningBn": "মজার কথা",
+      "example": "He told a funny joke."
+    },
+    {
+      "word": "Open-minded",
+      "meaningBn": "নতুন মতামত বিবেচনায় আগ্রহী",
+      "definitionEn": "Willing to consider ideas different from your own.",
+      "example": "I try to stay open-minded."
+    },
+    {
+      "word": "Sharp",
+      "meaningBn": "ছবিতে স্পষ্ট",
+      "example": "The image looks sharp."
+    },
+    {
+      "word": "Blurry",
+      "meaningBn": "ঝাপসা",
+      "definitionEn": "Hard to see clearly because the edges look soft.",
+      "example": "This photo is a little blurry."
+    },
+    {
+      "word": "Photographer",
+      "meaningBn": "আলোকচিত্রী",
+      "example": "A photographer visited our college."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "What are you like?",
+      "meaningBn": "আপনি কেমন মানুষ?"
+    },
+    {
+      "phrase": "What do you like?",
+      "meaningBn": "আপনি কী পছন্দ করেন?"
+    },
+    {
+      "phrase": "I’m a little quiet at first.",
+      "meaningBn": "শুরুতে আমি একটু কম কথা বলি।"
+    },
+    {
+      "phrase": "Once I get to know someone…",
+      "meaningBn": "কারও সঙ্গে পরিচয় জমে গেলে…"
+    },
+    {
+      "phrase": "Most of the time…",
+      "meaningBn": "বেশির ভাগ সময়…"
+    },
+    {
+      "phrase": "We have something in common.",
+      "meaningBn": "আমাদের মধ্যে একটা মিল আছে।"
+    },
+    {
+      "phrase": "My friends would probably say…",
+      "meaningBn": "আমার বন্ধুরা হয়তো বলবে…"
+    },
+    {
+      "phrase": "I’m curious about…",
+      "meaningBn": "… নিয়ে আমার কৌতূহল আছে।"
+    },
+    {
+      "phrase": "I find it easier to…",
+      "meaningBn": "আমার কাছে … করা বেশি সহজ মনে হয়।"
+    },
+    {
+      "phrase": "I’m happy to change my plans.",
+      "meaningBn": "প্রয়োজনে পরিকল্পনা বদলাতে আমার আপত্তি নেই।"
+    },
+    {
+      "phrase": "I hardly said a word.",
+      "meaningBn": "আমি প্রায় কোনো কথাই বলিনি।"
+    },
+    {
+      "phrase": "I usually stay behind the camera.",
+      "meaningBn": "আমি সাধারণত ক্যামেরার পেছনেই থাকি।"
+    },
+    {
+      "phrase": "I used to think…",
+      "meaningBn": "আমি আগে ভাবতাম…"
+    },
+    {
+      "phrase": "I’ve become more open-minded.",
+      "meaningBn": "আমি এখন ভিন্ন মতামত আগের চেয়ে বেশি খোলা মনে বিবেচনা করি।"
+    }
+  ],
+  "structures": [
+    {
+      "pattern": "I’m + adjective + around new people",
+      "example": "I’m quiet around new people."
+    },
+    {
+      "pattern": "I’m curious about + noun",
+      "example": "I’m curious about photography."
+    },
+    {
+      "pattern": "I prefer + noun + to + noun",
+      "example": "I prefer small groups to large crowds."
+    }
+  ],
+  "mistakes": [
+    {
+      "incorrect": "I am a quiet.",
+      "correct": "I am quiet.",
+      "reasonBn": "শুধু বিশেষণ quiet-এর আগে a বসে না। a quiet person বলতে পারেন।"
+    },
+    {
+      "incorrect": "I am interesting in photography.",
+      "correct": "I am interested in photography.",
+      "reasonBn": "নিজের আগ্রহ বোঝাতে interested in বলুন।"
+    },
+    {
+      "incorrect": "I prefer small groups than crowds.",
+      "correct": "I prefer small groups to crowds.",
+      "reasonBn": "দুটি পছন্দের তুলনায় prefer-এর সঙ্গে to বসে।"
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "Imran",
+      "line": "You were very quiet at the meeting. Were you bored?"
+    },
+    {
+      "speaker": "Lina",
+      "line": "Actually, I was listening closely. I’m a little shy at first."
+    },
+    {
+      "speaker": "Imran",
+      "line": "What did you think of the last photo?"
+    },
+    {
+      "speaker": "Lina",
+      "line": "I loved it! Did you notice the bird in the window?"
+    },
+    {
+      "speaker": "Imran",
+      "line": "I missed that. You’re really observant."
+    },
+    {
+      "speaker": "Lina",
+      "line": "Thanks. I like looking for little surprises in photos."
+    }
+  ],
+  "practice": [
+    {
+      "title": "Two Similar Questions",
+      "instructionBn": "বন্ধুকে “What are you like?” ও “What do you like?” প্রশ্ন দুটি করতে বলুন। প্রথমটির উত্তরে আপনার স্বভাব আর দ্বিতীয়টির উত্তরে আপনার পছন্দ নিয়ে দুটি করে বাক্য বলুন।"
+    },
+    {
+      "title": "Show a Trait",
+      "instructionBn": "আপনার একটি বৈশিষ্ট্য বেছে নিন। শব্দটি না বলে ৩০ সেকেন্ডে এমন একটি ঘটনা বলুন যা থেকে আপনার বন্ধু বৈশিষ্ট্যটি অনুমান করতে পারেন।"
+    },
+    {
+      "title": "Two Sides of Me",
+      "instructionBn": "নতুন মানুষের সঙ্গে আর ঘনিষ্ঠ বন্ধুদের সঙ্গে আপনি কেমন আচরণ করেন তা চারটি বাক্যে বলুন। প্রতিটি পরিস্থিতির একটি উদাহরণ দিন।"
+    },
+    {
+      "title": "A First Impression",
+      "instructionBn": "ধরুন ক্লাবে আপনি চুপ করে ছিলেন বলে একজন সহপাঠী ভেবেছেন আপনার ভালো লাগেনি। এক মিনিটের কথোপকথনে তাঁর ধারণাটি শুনুন এবং আপনি তখন কী ভাবছিলেন তা বুঝিয়ে বলুন।"
+    },
+    {
+      "title": "How I Have Changed",
+      "instructionBn": "এক বছর আগে আপনার স্বভাব কেমন ছিল আর এখন কী বদলেছে তা বন্ধুকে ৪৫ সেকেন্ডে বলুন। “I used to…” ও “These days…” ব্যবহার করুন।"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "skill-01",
+      "statement": "I can explain the difference between what I’m like and what I like."
+    },
+    {
+      "id": "skill-02",
+      "statement": "I can describe myself using two personality words."
+    },
+    {
+      "id": "skill-03",
+      "statement": "I can give an example of a personal characteristic."
+    },
+    {
+      "id": "skill-04",
+      "statement": "I can explain how I behave in different groups."
+    },
+    {
+      "id": "skill-05",
+      "statement": "I can clear up a mistaken first impression."
+    },
+    {
+      "id": "skill-06",
+      "statement": "I can describe a change in my personality."
+    }
+  ],
+  "finalGoal": [
+    "Imagine you’re meeting a club member for the first time. Speak for about two minutes without a script. Describe yourself using two personality words and mention one interest.",
+    "Tell a short story that shows one of those qualities. Describe how your behaviour changes with different people or how your personality has changed over time.",
+    "Ask your partner which quality came through in your story. If they heard something different from what you meant, explain it another way."
+  ]
+}

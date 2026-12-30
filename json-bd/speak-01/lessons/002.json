@@ -1,0 +1,419 @@
+{
+  "id": "002",
+  "objective": "By the end of this lesson, you’ll be able to give your full name, spell it over the phone, explain what you like to be called and politely correct a mistake. You’ll also tell a short story about your name.",
+  "introduction": [
+    "Imagine arriving at a workshop. The person at the desk asks for your full name, but the student beside you asks, “What should I call you?” You might give two different answers.",
+    "Try this pattern aloud. “My full name is [Full Name]. I usually go by [Preferred Name].” If you use the same name everywhere, you can simply say, “Please call me [Name].”",
+    "In the examples, Nila Karim uses Karim as her family name. Names can have different structures. Use the parts that fit your own name. If you have a single name, you can say, “I go by one name. It’s [Name].”"
+  ],
+  "levels": {
+    "easy": [
+      {
+        "question": "What's your full name?",
+        "answers": {
+          "short": "Nila Karim.",
+          "natural": "My full name is Nila Karim. You can call me Nila.",
+          "detailed": "My full name is Nila Karim. I use both names on certificates, but my classmates usually call me Nila."
+        }
+      },
+      {
+        "question": "Could you spell your first name for me?",
+        "answers": {
+          "short": "N-I-L-A.",
+          "natural": "Sure. It's N-I-L-A. That's four letters.",
+          "detailed": "It's N-I-L-A. That's N as in November, I as in India, L as in London and A as in apple."
+        }
+      },
+      {
+        "question": "Do you have a nickname?",
+        "answers": {
+          "short": "Yes, Nilu.",
+          "natural": "Yes, my family calls me Nilu. At college, I usually go by Nila.",
+          "detailed": "My family calls me Nilu. My cousins have used that name since we were children, but I introduce myself as Nila at college."
+        }
+      }
+    ],
+    "medium": [
+      {
+        "question": "Which name would you like on your name badge?",
+        "answers": {
+          "short": "Nila, please.",
+          "natural": "Just Nila, please. That's what everyone here calls me.",
+          "detailed": "Just Nila, please. That's what my classmates call me, and it's easy to read from across the room. I'd like my full name on the certificate, though."
+        }
+      },
+      {
+        "question": "I'm sorry, did you say “Nyla”?",
+        "answers": {
+          "short": "It's Nila.",
+          "natural": "Almost! It sounds like “NEE-la”.",
+          "detailed": "Almost! It's Nila. The first part sounds like “knee”, so I say “NEE-la”. Thanks for checking."
+        }
+      },
+      {
+        "question": "Who chose your name, and why?",
+        "answers": {
+          "short": "My grandmother did.",
+          "natural": "My grandmother named me after a childhood friend.",
+          "detailed": "My grandmother chose it. She used to tell me stories about a childhood friend called Nila. When I was born, she suggested the name to my parents, and they both liked it."
+        }
+      }
+    ],
+    "advanced": [
+      {
+        "question": "There are two people called Nila on our workshop list. How can we tell you apart?",
+        "answers": {
+          "short": "I'm Nila Karim.",
+          "natural": "I'm Nila Karim. You can call me Nila K during the session.",
+          "detailed": "I'm Nila Karim, and the other student is Nila Hasan. We're both in the morning group, so the session time won't help. Could you put our full names on the attendance sheet? When you call the roll, you can call me Nila K. That's what we do in our English club."
+        }
+      },
+      {
+        "question": "I'm reading your name back over the phone. Is it Nila Rahim?",
+        "answers": {
+          "short": "It's Nila Karim.",
+          "natural": "My first name is right, but my surname is Karim. That's K-A-R-I-M.",
+          "detailed": "You've got my first name right. My surname is Karim. The line is a little noisy, so let me spell it slowly. That's K as in kite, A, R, I, M. Could you read the full name back to me once more? I want to make sure it's right before you print the certificate."
+        }
+      },
+      {
+        "question": "What does your name tell people about you, and what would you like them to know beyond it?",
+        "answers": {
+          "short": "My nickname reminds me of home.",
+          "natural": "My family calls me Nilu. At college, people know me as Nila, the one who loves drawing.",
+          "detailed": "When someone calls me Nilu, I know they're probably part of my family. That name reminds me of evenings on my grandmother's balcony in Khulna. At college, I'm Nila, the person who brings a sketchbook to every club meeting. I like both names. One connects me to my family, and the other reminds me of the friends I've made through drawing."
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "Full name",
+      "meaningBn": "পুরো নাম",
+      "definitionEn": "All the parts of a person's name together.",
+      "example": "Please write your full name here."
+    },
+    {
+      "word": "Identity",
+      "meaningBn": "পরিচয়",
+      "definitionEn": "The things that make you who you are, such as your background and experiences.",
+      "example": "My language is part of my identity."
+    },
+    {
+      "word": "First name",
+      "meaningBn": "নামের প্রথম অংশ",
+      "example": "My first name is Nila."
+    },
+    {
+      "word": "Surname",
+      "meaningBn": "পদবি বা বংশনাম",
+      "definitionEn": "A family name, often shared by members of a family.",
+      "example": "Could you spell your surname?"
+    },
+    {
+      "word": "Family name",
+      "meaningBn": "পারিবারিক নাম",
+      "example": "Karim is my family name."
+    },
+    {
+      "word": "Preferred name",
+      "meaningBn": "যে নামে ডাকলে আপনি স্বাচ্ছন্দ্য বোধ করেন",
+      "definitionEn": "The name you would like people to use for you.",
+      "example": "What is your preferred name?"
+    },
+    {
+      "word": "Nickname",
+      "meaningBn": "ডাকনাম",
+      "definitionEn": "An informal name that friends or family use for someone.",
+      "example": "My nickname is Nilu."
+    },
+    {
+      "word": "Single name",
+      "meaningBn": "একটিমাত্র নাম",
+      "example": "I use a single name."
+    },
+    {
+      "word": "Spell",
+      "meaningBn": "বানান বলা বা লেখা",
+      "definitionEn": "To say or write the letters of a word in order.",
+      "example": "Can you spell Karim for me?"
+    },
+    {
+      "word": "Letter",
+      "meaningBn": "বর্ণ",
+      "example": "The last letter is M."
+    },
+    {
+      "word": "Pronounce",
+      "meaningBn": "উচ্চারণ করা",
+      "definitionEn": "To say a word or name aloud in a particular way.",
+      "example": "How do you pronounce Nila?"
+    },
+    {
+      "word": "Pronunciation",
+      "meaningBn": "উচ্চারণ",
+      "example": "Thanks for helping me with the pronunciation."
+    },
+    {
+      "word": "Syllable",
+      "meaningBn": "শব্দের একবারে উচ্চারিত অংশ",
+      "definitionEn": "A part of a word spoken as one beat, like “Ni” in “Nila”.",
+      "example": "Say the first syllable slowly."
+    },
+    {
+      "word": "Correct",
+      "meaningBn": "ভুল সংশোধন করা",
+      "example": "May I correct the spelling?"
+    },
+    {
+      "word": "Politely",
+      "meaningBn": "ভদ্রভাবে",
+      "example": "She politely asked me to repeat my name."
+    },
+    {
+      "word": "Mistake",
+      "meaningBn": "ভুল",
+      "example": "There's a mistake on my card."
+    },
+    {
+      "word": "Name badge",
+      "meaningBn": "নাম লেখা ব্যাজ",
+      "example": "I put on my name badge."
+    },
+    {
+      "word": "Certificate",
+      "meaningBn": "সনদপত্র",
+      "example": "Please check the name on my certificate."
+    },
+    {
+      "word": "Classmate",
+      "meaningBn": "সহপাঠী",
+      "example": "My classmate has the same name."
+    },
+    {
+      "word": "Choose",
+      "meaningBn": "বেছে নেওয়া",
+      "example": "You can choose a shorter name."
+    },
+    {
+      "word": "Suggest",
+      "meaningBn": "প্রস্তাব করা",
+      "example": "I suggest using our initials."
+    },
+    {
+      "word": "Childhood",
+      "meaningBn": "শৈশব",
+      "example": "That name brings back childhood memories."
+    },
+    {
+      "word": "Workshop",
+      "meaningBn": "কর্মশালা",
+      "example": "I signed up for a workshop."
+    },
+    {
+      "word": "Session",
+      "meaningBn": "অধিবেশন বা ক্লাসের নির্দিষ্ট সময়",
+      "example": "The morning session starts at nine."
+    },
+    {
+      "word": "Attendance sheet",
+      "meaningBn": "উপস্থিতির তালিকা",
+      "definitionEn": "A list used to record who is present.",
+      "example": "I signed the attendance sheet."
+    },
+    {
+      "word": "Initial",
+      "meaningBn": "নামের কোনো অংশের প্রথম অক্ষর",
+      "definitionEn": "The first letter of a name, such as K for Karim.",
+      "example": "My surname starts with the initial K."
+    },
+    {
+      "word": "Noisy",
+      "meaningBn": "কোলাহলপূর্ণ",
+      "example": "The room is too noisy to hear you."
+    },
+    {
+      "word": "Print",
+      "meaningBn": "ছাপানো",
+      "example": "Please print my full name."
+    },
+    {
+      "word": "Remind",
+      "meaningBn": "মনে করিয়ে দেওয়া",
+      "example": "Could you remind me of your name?"
+    },
+    {
+      "word": "Sketchbook",
+      "meaningBn": "ছবি আঁকার খাতা",
+      "example": "I wrote my name inside my sketchbook."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "My full name is…",
+      "meaningBn": "আমার পুরো নাম…"
+    },
+    {
+      "phrase": "I usually go by…",
+      "meaningBn": "সাধারণত সবাই আমাকে … নামে ডাকে।"
+    },
+    {
+      "phrase": "You can call me…",
+      "meaningBn": "আপনি আমাকে … বলে ডাকতে পারেন।"
+    },
+    {
+      "phrase": "My family calls me…",
+      "meaningBn": "বাড়িতে আমাকে … বলে ডাকে।"
+    },
+    {
+      "phrase": "What should I call you?",
+      "meaningBn": "আমি আপনাকে কী বলে ডাকব?"
+    },
+    {
+      "phrase": "Could you spell that for me?",
+      "meaningBn": "আপনি কি বানানটা বলে দেবেন?"
+    },
+    {
+      "phrase": "Let me spell it slowly.",
+      "meaningBn": "আমি ধীরে ধীরে বানানটা বলছি।"
+    },
+    {
+      "phrase": "That's K as in kite.",
+      "meaningBn": "K দিয়ে যেমন kite লেখা হয়, সেই K।"
+    },
+    {
+      "phrase": "How do you pronounce your name?",
+      "meaningBn": "আপনার নামটি কীভাবে উচ্চারণ করেন?"
+    },
+    {
+      "phrase": "The first part sounds like…",
+      "meaningBn": "প্রথম অংশটা শুনতে …-এর মতো।"
+    },
+    {
+      "phrase": "Thanks for checking.",
+      "meaningBn": "নিশ্চিত হয়ে নেওয়ার জন্য ধন্যবাদ।"
+    },
+    {
+      "phrase": "Could you read that back to me?",
+      "meaningBn": "আপনি যা লিখেছেন তা কি আমাকে পড়ে শোনাবেন?"
+    },
+    {
+      "phrase": "I'd like my full name on the certificate.",
+      "meaningBn": "আমি চাই সনদপত্রে আমার পুরো নাম থাকুক।"
+    },
+    {
+      "phrase": "My name reminds me of…",
+      "meaningBn": "আমার নাম শুনলে …-এর কথা মনে পড়ে।"
+    }
+  ],
+  "structures": [
+    {
+      "pattern": "I go by + name",
+      "example": "I go by Nila."
+    },
+    {
+      "pattern": "Please call me + name",
+      "example": "Please call me Nilu."
+    },
+    {
+      "pattern": "It’s + letter + as in + word",
+      "example": "It’s K as in kite."
+    }
+  ],
+  "mistakes": [
+    {
+      "incorrect": "My name Nila.",
+      "correct": "My name is Nila.",
+      "reasonBn": "My name-এর পরে is বসে।"
+    },
+    {
+      "incorrect": "How to spell your name?",
+      "correct": "How do you spell your name?",
+      "reasonBn": "সরাসরি প্রশ্নে How do you দিয়ে শুরু করুন।"
+    },
+    {
+      "incorrect": "Please call me as Nila.",
+      "correct": "Please call me Nila.",
+      "reasonBn": "call me-এর পর সরাসরি নাম বলুন।"
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "Sam",
+      "line": "Welcome to the workshop. What’s your full name?"
+    },
+    {
+      "speaker": "Nila",
+      "line": "Nila Karim. Could you put just Nila on my badge?"
+    },
+    {
+      "speaker": "Sam",
+      "line": "Of course. Is your surname spelled K-A-R-E-M?"
+    },
+    {
+      "speaker": "Nila",
+      "line": "Almost. It’s K-A-R-I-M, with an I."
+    },
+    {
+      "speaker": "Sam",
+      "line": "Got it. Nila Karim on the certificate and Nila on the badge?"
+    },
+    {
+      "speaker": "Nila",
+      "line": "That’s right. Thanks for checking!"
+    }
+  ],
+  "practice": [
+    {
+      "title": "Two Ways to Introduce Yourself",
+      "instructionBn": "আপনি একটি কর্মশালায় গেছেন। প্রথমে নিবন্ধন ডেস্কে পুরো নাম বলুন। এরপর পাশের সহপাঠীকে বলুন কোন নামে আপনাকে ডাকতে পারেন। দুই পরিস্থিতির জন্য একটি করে ইংরেজি বাক্য বলুন।"
+    },
+    {
+      "title": "Spell It Over the Phone",
+      "instructionBn": "একজন বন্ধুকে আপনার নাম না দেখিয়ে ইংরেজিতে বানান বলুন। বন্ধু যা লিখেছেন তা পড়ে শোনাতে বলুন। একটি অক্ষর বোঝাতে “K as in kite” পদ্ধতিটি ব্যবহার করুন। এবার ভূমিকা বদলান।"
+    },
+    {
+      "title": "A Polite Correction",
+      "instructionBn": "বন্ধুকে ইচ্ছা করে আপনার নাম একটু ভুল উচ্চারণ করতে বলুন। দুই বা তিনটি বাক্যে তাঁকে সঠিক উচ্চারণটি শোনান। নামটি প্রথমে ভাগ করে, তারপর স্বাভাবিক গতিতে বলুন। শেষে ধন্যবাদ দিন।"
+    },
+    {
+      "title": "The Story Behind My Name",
+      "instructionBn": "আপনার নাম কে রেখেছেন বা নামটির সঙ্গে কোন স্মৃতি জড়িয়ে আছে, তা নিয়ে একজন সহপাঠীর সঙ্গে ৩০ সেকেন্ড ইংরেজিতে কথা বলুন। নামের ইতিহাস জানা না থাকলে আপনার পছন্দের সম্বোধন ও তার কারণ বলুন।"
+    },
+    {
+      "title": "Check the Workshop List",
+      "instructionBn": "আপনি ও আরেকজন শিক্ষার্থীর নামের প্রথম অংশ একই। বন্ধুকে কর্মশালার আয়োজকের ভূমিকায় রাখুন। এক মিনিটের কথোপকথনে আপনাদের আলাদা করে চেনার উপায় বলুন এবং ব্যাজ ও সনদে কী নাম ছাপা হবে তা নিশ্চিত করুন।"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "skill-01",
+      "statement": "I can say my full name clearly."
+    },
+    {
+      "id": "skill-02",
+      "statement": "I can tell someone what to call me."
+    },
+    {
+      "id": "skill-03",
+      "statement": "I can spell my name over the phone and ask the listener to read it back."
+    },
+    {
+      "id": "skill-04",
+      "statement": "I can correct a mispronunciation politely."
+    },
+    {
+      "id": "skill-05",
+      "statement": "I can explain which name to put on a badge or certificate."
+    },
+    {
+      "id": "skill-06",
+      "statement": "I can share a memory or preference connected to my name without reading."
+    }
+  ],
+  "finalGoal": [
+    "Have a two-minute conversation with a partner without reading a script. Your partner is welcoming you to a workshop.",
+    "Give your full name, say what you like to be called and spell your name. Ask your partner to read it back with one deliberate mistake. Correct it politely and agree on the name for your badge.",
+    "Finish by sharing a short memory or explaining why you prefer that name. Ask your partner what they like to be called, then use their name when you thank them."
+  ]
+}

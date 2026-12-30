@@ -1,0 +1,419 @@
+{
+  "id": "004",
+  "objective": "Introduce your hometown to someone you’ve just met. Explain where you grew up, describe a familiar place and share one memory that shows why it matters to you.",
+  "introduction": [
+    "At a new college, a classmate might ask, “Where are you from?” Start with the place you call home. “I’m from [Town].” If you grew up in a village, try “I’m from a village near [Town].”",
+    "You may live somewhere else now. Listen to the difference in meaning between “I grew up in Kushtia” and “I live in Dhaka now.” Both can be true at the same time.",
+    "Give your listener a detail they can ask about. “Our lane used to smell of fresh bread every morning” gives a new friend a good reason to ask, “Was there a bakery nearby?”"
+  ],
+  "levels": {
+    "easy": [
+      {
+        "question": "Where are you from?",
+        "answers": {
+          "short": "I'm from Kushtia.",
+          "natural": "I’m from Kushtia, in western Bangladesh. I grew up there.",
+          "detailed": "I grew up in Kushtia, in western Bangladesh. My family still lives there, and I go back whenever I have a break from college."
+        }
+      },
+      {
+        "question": "Do you still live there?",
+        "answers": {
+          "short": "No, I moved.",
+          "natural": "No, I live in Dhaka now. I moved here for college last year.",
+          "detailed": "I moved to Dhaka last year for college. I live near campus now, but I still think of Kushtia as home."
+        }
+      },
+      {
+        "question": "What’s your neighbourhood like?",
+        "answers": {
+          "short": "It's quiet in the morning.",
+          "natural": "It’s quiet in the morning. By late afternoon, the lane fills up with children playing cricket.",
+          "detailed": "Our lane is quiet until school ends. Then the children come out with their cricket bats, and you can hear them from our kitchen."
+        }
+      }
+    ],
+    "medium": [
+      {
+        "question": "What’s your favourite place back home?",
+        "answers": {
+          "short": "A little bakery.",
+          "natural": "I love the bakery where my friend and I used to share a bun.",
+          "detailed": "There’s a little bakery at the end of our lane. It has a wooden bench outside. My best friend and I used to sit there after school and share a warm bun."
+        }
+      },
+      {
+        "question": "What do you miss most when you’re away?",
+        "answers": {
+          "short": "I miss my neighbours.",
+          "natural": "I miss bumping into familiar faces on my way to the market.",
+          "detailed": "I miss running into people I know. On my way to the market, I’d often meet an old teacher or a neighbour. A five-minute walk could take half an hour!"
+        }
+      },
+      {
+        "question": "How often do you go back?",
+        "answers": {
+          "short": "Every couple of months.",
+          "natural": "I try to visit every two months unless I have exams.",
+          "detailed": "I try to go home every couple of months. If I have exams, I wait until they’re over. My mother usually calls the day before I travel to ask what I’d like for dinner."
+        }
+      }
+    ],
+    "advanced": [
+      {
+        "question": "Can you share a childhood memory of your neighbourhood?",
+        "answers": {
+          "short": "I remember playing cricket.",
+          "natural": "Our ball once rolled into a bakery, and the baker invented a new cricket rule for us.",
+          "detailed": "One rainy afternoon, our cricket ball rolled into the bakery. We all stood outside, too nervous to go in. A minute later, the baker came out with the ball in one hand and a piece of chalk in the other. He drew a line across the lane and said, “From now on, a shot past this line is out!” We played by his rule for years."
+        }
+      },
+      {
+        "question": "Has your hometown changed since you were a child?",
+        "answers": {
+          "short": "Yes, we've lost a field.",
+          "natural": "Flats have replaced our old field, so children fly kites from rooftops now.",
+          "detailed": "The empty field behind our house is a block of flats now. I miss flying kites there with my cousins. On my last visit, though, I saw children on the rooftops calling out to each other as they flew their kites. I smiled because I could still hear the same excited voices."
+        }
+      },
+      {
+        "question": "You’ve lived in two cities. Which one feels like home to you?",
+        "answers": {
+          "short": "Kushtia feels like home.",
+          "natural": "I live in Dhaka, but hearing my nickname in Kushtia always makes me feel at home.",
+          "detailed": "Dhaka is where I’ve learned to live on my own. I have friends here, and I know which bus to catch without asking anyone. But whenever I step off the bus in Kushtia and hear someone call out my nickname, I feel at home. What about you? Is there a place where everyone knows you by name?"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "Hometown",
+      "meaningBn": "নিজ শহর বা যে এলাকায় বড় হয়েছেন",
+      "definitionEn": "The town or city you come from or grew up in.",
+      "example": "Kushtia is my hometown."
+    },
+    {
+      "word": "Village",
+      "meaningBn": "গ্রাম",
+      "example": "My village is near a river."
+    },
+    {
+      "word": "Western",
+      "meaningBn": "পশ্চিমাঞ্চলের",
+      "example": "I grew up in western Bangladesh."
+    },
+    {
+      "word": "Neighbourhood",
+      "meaningBn": "পাড়া বা আশপাশের এলাকা",
+      "definitionEn": "The area around your home.",
+      "example": "I know everyone in my neighbourhood."
+    },
+    {
+      "word": "Neighbour",
+      "meaningBn": "প্রতিবেশী",
+      "example": "Our neighbour grows roses."
+    },
+    {
+      "word": "Lane",
+      "meaningBn": "গলি",
+      "definitionEn": "A narrow road or street.",
+      "example": "We played cricket in the lane."
+    },
+    {
+      "word": "Quiet",
+      "meaningBn": "শান্ত",
+      "example": "The streets are quiet at dawn."
+    },
+    {
+      "word": "Nearby",
+      "meaningBn": "কাছাকাছি",
+      "example": "My cousins live nearby."
+    },
+    {
+      "word": "Familiar",
+      "meaningBn": "চেনা",
+      "definitionEn": "Easy to recognise because you have seen or heard it before.",
+      "example": "I heard a familiar voice."
+    },
+    {
+      "word": "Bakery",
+      "meaningBn": "রুটি ও কেক তৈরির দোকান",
+      "definitionEn": "A place where bread and cakes are made or sold.",
+      "example": "We stopped at the bakery."
+    },
+    {
+      "word": "Baker",
+      "meaningBn": "যিনি রুটি বা কেক তৈরি করেন",
+      "example": "The baker gave us warm bread."
+    },
+    {
+      "word": "Wooden",
+      "meaningBn": "কাঠের",
+      "example": "We sat on a wooden bench."
+    },
+    {
+      "word": "Bench",
+      "meaningBn": "বেঞ্চ",
+      "example": "There's a bench by the door."
+    },
+    {
+      "word": "Bun",
+      "meaningBn": "ছোট গোল পাউরুটি",
+      "example": "I bought a fresh bun."
+    },
+    {
+      "word": "Share",
+      "meaningBn": "ভাগ করে নেওয়া",
+      "example": "Let's share this bun."
+    },
+    {
+      "word": "Miss",
+      "meaningBn": "কারও বা কিছুর অভাব অনুভব করা",
+      "definitionEn": "To wish someone or something you care about were with you.",
+      "example": "I miss my old friends."
+    },
+    {
+      "word": "Market",
+      "meaningBn": "বাজার",
+      "example": "We walked to the market."
+    },
+    {
+      "word": "Visit",
+      "meaningBn": "বেড়াতে যাওয়া",
+      "example": "I visit home during the holidays."
+    },
+    {
+      "word": "Childhood",
+      "meaningBn": "শৈশব",
+      "definitionEn": "The time in your life when you were a child.",
+      "example": "I spent my childhood here."
+    },
+    {
+      "word": "Memory",
+      "meaningBn": "স্মৃতি",
+      "definitionEn": "Something you remember from the past.",
+      "example": "That's my favourite memory."
+    },
+    {
+      "word": "Roll",
+      "meaningBn": "গড়িয়ে যাওয়া",
+      "example": "We watched the ball roll away."
+    },
+    {
+      "word": "Nervous",
+      "meaningBn": "ভয়ে বা দুশ্চিন্তায় অস্থির",
+      "example": "I felt nervous about going inside."
+    },
+    {
+      "word": "Chalk",
+      "meaningBn": "চক",
+      "example": "He drew a line with chalk."
+    },
+    {
+      "word": "Rule",
+      "meaningBn": "নিয়ম",
+      "example": "We agreed on a new rule."
+    },
+    {
+      "word": "Empty",
+      "meaningBn": "খালি",
+      "example": "The field was empty."
+    },
+    {
+      "word": "Field",
+      "meaningBn": "মাঠ",
+      "example": "We used to play in that field."
+    },
+    {
+      "word": "Flat",
+      "meaningBn": "অ্যাপার্টমেন্ট বা ফ্ল্যাট",
+      "example": "My sister rents a flat nearby."
+    },
+    {
+      "word": "Rooftop",
+      "meaningBn": "বাড়ির ছাদ",
+      "definitionEn": "The outside surface at the top of a building.",
+      "example": "We flew kites from the rooftop."
+    },
+    {
+      "word": "Kite",
+      "meaningBn": "ঘুড়ি",
+      "example": "My kite got stuck in a tree."
+    },
+    {
+      "word": "Nickname",
+      "meaningBn": "ডাকনাম",
+      "definitionEn": "An informal name used by friends or family.",
+      "example": "My neighbours still use my nickname."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "I’m originally from…",
+      "meaningBn": "আমি মূলত … এলাকার মানুষ।"
+    },
+    {
+      "phrase": "I grew up in…",
+      "meaningBn": "আমি …-এ বড় হয়েছি।"
+    },
+    {
+      "phrase": "I’m from a village near…",
+      "meaningBn": "আমি …-এর কাছের একটি গ্রামের মানুষ।"
+    },
+    {
+      "phrase": "I live in Dhaka now.",
+      "meaningBn": "আমি এখন ঢাকায় থাকি।"
+    },
+    {
+      "phrase": "I moved here for college.",
+      "meaningBn": "আমি কলেজে পড়তে এখানে এসেছি।"
+    },
+    {
+      "phrase": "What’s your neighbourhood like?",
+      "meaningBn": "আপনাদের পাড়াটা কেমন?"
+    },
+    {
+      "phrase": "At the end of our lane…",
+      "meaningBn": "আমাদের গলির শেষে…"
+    },
+    {
+      "phrase": "We used to sit there.",
+      "meaningBn": "আমরা আগে ওখানে বসতাম।"
+    },
+    {
+      "phrase": "I miss running into…",
+      "meaningBn": "…-এর সঙ্গে হঠাৎ দেখা হওয়ার সেই মুহূর্তগুলো খুব মনে পড়ে।"
+    },
+    {
+      "phrase": "Every couple of months…",
+      "meaningBn": "প্রায় দুই মাস পরপর…"
+    },
+    {
+      "phrase": "On my last visit…",
+      "meaningBn": "গতবার যখন গিয়েছিলাম…"
+    },
+    {
+      "phrase": "I feel at home there.",
+      "meaningBn": "ওখানে আমার আপন আপন লাগে।"
+    },
+    {
+      "phrase": "Everyone knows me by name.",
+      "meaningBn": "সবাই আমাকে নাম ধরে চেনে।"
+    },
+    {
+      "phrase": "What about you?",
+      "meaningBn": "আর আপনার কথা বলুন।"
+    }
+  ],
+  "structures": [
+    {
+      "pattern": "I grew up in + place",
+      "example": "I grew up in Kushtia."
+    },
+    {
+      "pattern": "I used to + base verb",
+      "example": "I used to play cricket here."
+    },
+    {
+      "pattern": "I miss + verb-ing",
+      "example": "I miss flying kites."
+    }
+  ],
+  "mistakes": [
+    {
+      "incorrect": "I grew up at Kushtia.",
+      "correct": "I grew up in Kushtia.",
+      "reasonBn": "শহরের নামের আগে এখানে in ব্যবহার করুন।"
+    },
+    {
+      "incorrect": "We used to played cricket.",
+      "correct": "We used to play cricket.",
+      "reasonBn": "অতীতের অভ্যাস বোঝাতে used to-এর পরে ক্রিয়ার মূল রূপ বসে।"
+    },
+    {
+      "incorrect": "I miss to play outside.",
+      "correct": "I miss playing outside.",
+      "reasonBn": "miss-এর পরে কাজ বোঝাতে ing যোগ করুন।"
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "Tina",
+      "line": "Did you grow up in Dhaka?"
+    },
+    {
+      "speaker": "Arif",
+      "line": "No, I grew up in Kushtia. I moved here for college."
+    },
+    {
+      "speaker": "Tina",
+      "line": "What do you miss about home?"
+    },
+    {
+      "speaker": "Arif",
+      "line": "The little bakery on our lane. We used to share warm buns after school."
+    },
+    {
+      "speaker": "Tina",
+      "line": "Is it still there?"
+    },
+    {
+      "speaker": "Arif",
+      "line": "Yes! I stop there every time I go back."
+    }
+  ],
+  "practice": [
+    {
+      "title": "Home and Now",
+      "instructionBn": "নতুন সহপাঠীকে তিনটি বাক্যে বলুন আপনি কোথা থেকে এসেছেন, কোথায় বড় হয়েছেন আর এখন কোথায় থাকেন। একই জায়গায় থাকলে বলুন “I still live there.”"
+    },
+    {
+      "title": "A Familiar Corner",
+      "instructionBn": "আপনার পাড়ার একটি চেনা জায়গার কথা বন্ধুকে ৩০ সেকেন্ড ধরে বলুন। সেখানে কী দেখেন, কী শোনেন আর কার সঙ্গে যান তা বলুন।"
+    },
+    {
+      "title": "A Childhood Rule",
+      "instructionBn": "ছোটবেলার কোনো খেলা বা অভ্যাস নিয়ে সহপাঠীকে চারটি বাক্য বলুন। অন্তত একবার “We used to…” ব্যবহার করুন।"
+    },
+    {
+      "title": "Then and Now",
+      "instructionBn": "আপনার এলাকায় কী বদলেছে আর কী আগের মতো আছে তা নিয়ে বন্ধুর সঙ্গে এক মিনিট কথা বলুন। প্রতিটির একটি করে উদাহরণ দিন।"
+    },
+    {
+      "title": "First Day at College",
+      "instructionBn": "বন্ধুকে নতুন সহপাঠীর ভূমিকায় রাখুন। তিনি কোথা থেকে এসেছেন জিজ্ঞেস করুন। তাঁর উত্তরের একটি বিষয় নিয়ে আরেকটি প্রশ্ন করুন। এরপর ভূমিকা বদলে এক মিনিট অনুশীলন করুন।"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "skill-01",
+      "statement": "I can say where I come from."
+    },
+    {
+      "id": "skill-02",
+      "statement": "I can explain where I grew up and where I live now."
+    },
+    {
+      "id": "skill-03",
+      "statement": "I can describe a familiar place in my neighbourhood."
+    },
+    {
+      "id": "skill-04",
+      "statement": "I can tell a short childhood story."
+    },
+    {
+      "id": "skill-05",
+      "statement": "I can describe one change in my hometown."
+    },
+    {
+      "id": "skill-06",
+      "statement": "I can ask a follow-up question about someone else’s hometown."
+    }
+  ],
+  "finalGoal": [
+    "Have a two-minute conversation with a new classmate without reading. Start with where you grew up and where you live now.",
+    "Describe a place you know well. Tell a short story about something that happened there and explain why you remember it.",
+    "Ask your classmate about their hometown. Listen for one detail and use it to ask another question."
+  ]
+}

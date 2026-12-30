@@ -1,0 +1,429 @@
+{
+  "id": "006",
+  "objective": "Talk about a strength and a weakness in a class discussion or interview. Use a real example to show what you do well, explain what you find difficult and describe a change you’re making.",
+  "introduction": [
+    "When someone asks about your strengths, think of something people often ask you to do. If your classmates ask you to explain difficult ideas, you could say, “I’m good at breaking a big idea into small steps.”",
+    "For a weakness, choose a specific situation. “I sometimes speak too fast during presentations” gives your listener a clearer picture than “I’m bad at speaking.”",
+    "Try three short sentences. “I find [Task] difficult. Last time, [What Happened]. Now I’m practising [New Habit].” Use an example from school, work or home."
+  ],
+  "levels": {
+    "easy": [
+      {
+        "question": "What’s one of your strengths?",
+        "answers": {
+          "short": "Explaining things.",
+          "natural": "I’m good at explaining things. I like using simple examples.",
+          "detailed": "I'm good at making difficult ideas easier to understand. When my sister gets stuck on a maths problem, I use things we have at home to show her how it works."
+        }
+      },
+      {
+        "question": "What do you find difficult?",
+        "answers": {
+          "short": "Speaking slowly.",
+          "natural": "I find it hard to speak slowly in front of a large group. I get nervous and rush through my points.",
+          "detailed": "When I speak to a large group, I get nervous and start talking too fast. Sometimes I finish an explanation before anyone has time to take notes."
+        }
+      },
+      {
+        "question": "How do you practise speaking more slowly?",
+        "answers": {
+          "short": "I practise pausing.",
+          "natural": "I read a short paragraph aloud. I pause at the end of each sentence and take a breath.",
+          "detailed": "I read a paragraph aloud every evening. I mark the ends of sentences and take a breath at each mark. Then I try the same thing without the paper."
+        }
+      }
+    ],
+    "medium": [
+      {
+        "question": "Can you give me an example of something you explained well?",
+        "answers": {
+          "short": "I explained fractions.",
+          "natural": "I folded a piece of paper to show my sister how two quarters make a half.",
+          "detailed": "My younger sister was confused about fractions. I folded a piece of paper in half and then into quarters. She unfolded it and showed me that two quarters make a half. That’s when I knew she understood."
+        }
+      },
+      {
+        "question": "How does your weakness affect your classmates?",
+        "answers": {
+          "short": "They miss some steps.",
+          "natural": "Sometimes my classmates ask me to repeat a step because I've gone too fast.",
+          "detailed": "When I speak too quickly, people sometimes miss a step. During a group presentation, a classmate asked me to repeat the instructions. I realised I’d moved on to the next slide before anyone had time to finish reading."
+        }
+      },
+      {
+        "question": "How do you know whether you’re improving?",
+        "answers": {
+          "short": "I ask a friend.",
+          "natural": "I ask my friend to repeat the main points in his own words after I explain something.",
+          "detailed": "Once a week, I explain a new idea to a friend for one minute. Then I ask him to tell me the main points in his own words. Yesterday he got all three, and he said the pauses helped."
+        }
+      }
+    ],
+    "advanced": [
+      {
+        "question": "Can a strength ever cause a problem?",
+        "answers": {
+          "short": "Yes, I sometimes explain too much.",
+          "natural": "I sometimes start explaining before I know which step the other person needs help with.",
+          "detailed": "Yes. I enjoy explaining things so much that I sometimes jump in before I know what the other person needs. Last week, a friend asked about a maths problem. I started from the beginning, but she only needed help with the last step. Now I ask, “Which part would you like to go over?” That saves us both time."
+        }
+      },
+      {
+        "question": "Tell me about a time you put feedback into practice.",
+        "answers": {
+          "short": "I started pausing more.",
+          "natural": "A teammate said my ideas ran together, so I marked places to pause in my notes.",
+          "detailed": "After a rehearsal, my teammate told me she couldn’t tell where one point ended and the next began. I marked a small star beside each main idea in my notes. Every time I saw a star, I paused and looked up. At the next rehearsal, she could follow the whole talk without looking at the slides."
+        }
+      },
+      {
+        "question": "If you joined our study group, what could you offer and what would you like to work on?",
+        "answers": {
+          "short": "I can explain tricky topics.",
+          "natural": "I can break difficult ideas into examples. I'd like to practise presenting them more slowly to a group.",
+          "detailed": "I could help the group review difficult topics by turning them into short examples. I’d also like to get better at explaining those examples to several people at once. For the next four weeks, I’d like to lead a two-minute review at each weekly meeting. Afterwards, I’ll ask someone to summarise the key points and tell me where I need to slow down."
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "Strength",
+      "meaningBn": "দক্ষতা বা শক্তির দিক",
+      "definitionEn": "Something you do well.",
+      "example": "Clear writing is a strength of mine."
+    },
+    {
+      "word": "Weakness",
+      "meaningBn": "দুর্বলতার দিক",
+      "definitionEn": "Something you find difficult or need to improve.",
+      "example": "I know how to work on this weakness."
+    },
+    {
+      "word": "Explain",
+      "meaningBn": "বুঝিয়ে বলা",
+      "example": "Can I explain the first step?"
+    },
+    {
+      "word": "Example",
+      "meaningBn": "উদাহরণ",
+      "example": "Let me give you an example."
+    },
+    {
+      "word": "Specific",
+      "meaningBn": "নির্দিষ্ট",
+      "definitionEn": "Clearly focused on one thing or situation.",
+      "example": "Could you be more specific?"
+    },
+    {
+      "word": "Situation",
+      "meaningBn": "পরিস্থিতি",
+      "example": "I felt nervous in that situation."
+    },
+    {
+      "word": "Habit",
+      "meaningBn": "অভ্যাস",
+      "definitionEn": "Something you do regularly, often without thinking.",
+      "example": "I'm trying to build a new habit."
+    },
+    {
+      "word": "Presentation",
+      "meaningBn": "উপস্থাপনা",
+      "definitionEn": "A talk in which you explain something to a group.",
+      "example": "My presentation lasted two minutes."
+    },
+    {
+      "word": "Rush",
+      "meaningBn": "তাড়াহুড়া করা",
+      "example": "I rush when I'm nervous."
+    },
+    {
+      "word": "Pause",
+      "meaningBn": "সাময়িক বিরতি নেওয়া",
+      "definitionEn": "To stop briefly before continuing.",
+      "example": "I pause after each idea."
+    },
+    {
+      "word": "Aloud",
+      "meaningBn": "শব্দ করে",
+      "example": "I read the paragraph aloud."
+    },
+    {
+      "word": "Breath",
+      "meaningBn": "শ্বাস",
+      "example": "Take a breath before you start."
+    },
+    {
+      "word": "Confused",
+      "meaningBn": "বুঝতে না পেরে বিভ্রান্ত",
+      "example": "I was confused by the last step."
+    },
+    {
+      "word": "Fraction",
+      "meaningBn": "ভগ্নাংশ",
+      "definitionEn": "A number that represents part of a whole.",
+      "example": "One half is a fraction."
+    },
+    {
+      "word": "Fold",
+      "meaningBn": "ভাঁজ করা",
+      "example": "Fold the paper in half."
+    },
+    {
+      "word": "Quarter",
+      "meaningBn": "চার ভাগের এক ভাগ",
+      "example": "Each piece is a quarter of the sheet."
+    },
+    {
+      "word": "Affect",
+      "meaningBn": "প্রভাব ফেলা",
+      "example": "Does my speed affect your understanding?"
+    },
+    {
+      "word": "Repeat",
+      "meaningBn": "আবার বলা",
+      "example": "Could you repeat the question?"
+    },
+    {
+      "word": "Instructions",
+      "meaningBn": "নির্দেশনা",
+      "example": "The instructions were clear."
+    },
+    {
+      "word": "Slide",
+      "meaningBn": "উপস্থাপনার একটি পৃষ্ঠা",
+      "example": "I showed the next slide."
+    },
+    {
+      "word": "Improve",
+      "meaningBn": "উন্নতি করা",
+      "example": "I want to improve my delivery."
+    },
+    {
+      "word": "Feedback",
+      "meaningBn": "কাজ সম্পর্কে মতামত বা পরামর্শ",
+      "definitionEn": "Comments about your work that help you understand how you did.",
+      "example": "Thanks for your helpful feedback."
+    },
+    {
+      "word": "Rehearsal",
+      "meaningBn": "মহড়া",
+      "definitionEn": "A practice session before a talk or performance.",
+      "example": "We had a rehearsal after class."
+    },
+    {
+      "word": "Teammate",
+      "meaningBn": "দলের সহকর্মী",
+      "example": "My teammate helped me practise."
+    },
+    {
+      "word": "Notes",
+      "meaningBn": "লিখে রাখা সংক্ষিপ্ত তথ্য",
+      "example": "I marked the pauses in my notes."
+    },
+    {
+      "word": "Review",
+      "meaningBn": "আবার দেখে নেওয়া",
+      "example": "Let's review the main points."
+    },
+    {
+      "word": "Summarise",
+      "meaningBn": "সংক্ষেপে মূল কথা বলা",
+      "definitionEn": "To give the main ideas in a few words.",
+      "example": "Please summarise the talk."
+    },
+    {
+      "word": "Progress",
+      "meaningBn": "অগ্রগতি",
+      "example": "I'm making steady progress."
+    },
+    {
+      "word": "Interview",
+      "meaningBn": "সাক্ষাৎকার",
+      "example": "I have an interview tomorrow."
+    },
+    {
+      "word": "Weekly",
+      "meaningBn": "সাপ্তাহিক",
+      "example": "We hold a weekly study session."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "One of my strengths is…",
+      "meaningBn": "আমার একটি শক্তির দিক হলো…"
+    },
+    {
+      "phrase": "I’m good at explaining things.",
+      "meaningBn": "আমি কোনো বিষয় বুঝিয়ে বলতে পারি।"
+    },
+    {
+      "phrase": "I find it hard to…",
+      "meaningBn": "… করা আমার কাছে কঠিন লাগে।"
+    },
+    {
+      "phrase": "I tend to speak too fast.",
+      "meaningBn": "আমার একটু বেশি দ্রুত কথা বলার প্রবণতা আছে।"
+    },
+    {
+      "phrase": "Let me give you an example.",
+      "meaningBn": "আপনাকে একটি উদাহরণ দিই।"
+    },
+    {
+      "phrase": "I take a breath.",
+      "meaningBn": "আমি একটু শ্বাস নিই।"
+    },
+    {
+      "phrase": "That’s when I realised…",
+      "meaningBn": "তখনই আমি বুঝতে পারলাম…"
+    },
+    {
+      "phrase": "Could you repeat that, please?",
+      "meaningBn": "অনুগ্রহ করে কথাটা আরেকবার বলবেন?"
+    },
+    {
+      "phrase": "In your own words…",
+      "meaningBn": "আপনার নিজের ভাষায়…"
+    },
+    {
+      "phrase": "Which part would you like to go over?",
+      "meaningBn": "কোন অংশটি আপনি আবার আলোচনা করতে চান?"
+    },
+    {
+      "phrase": "I’m working on…",
+      "meaningBn": "আমি … নিয়ে কাজ করছি।"
+    },
+    {
+      "phrase": "I’ve made some progress.",
+      "meaningBn": "আমার কিছুটা উন্নতি হয়েছে।"
+    },
+    {
+      "phrase": "For the next four weeks…",
+      "meaningBn": "আগামী চার সপ্তাহ ধরে…"
+    },
+    {
+      "phrase": "What could I do differently?",
+      "meaningBn": "আমি কীভাবে কাজটা অন্যভাবে করতে পারি?"
+    }
+  ],
+  "structures": [
+    {
+      "pattern": "I’m good at + verb-ing",
+      "example": "I’m good at explaining ideas."
+    },
+    {
+      "pattern": "I find it hard to + base verb",
+      "example": "I find it hard to slow down."
+    },
+    {
+      "pattern": "I’m working on + noun",
+      "example": "I’m working on my delivery."
+    }
+  ],
+  "mistakes": [
+    {
+      "incorrect": "I’m good in explaining things.",
+      "correct": "I’m good at explaining things.",
+      "reasonBn": "দক্ষতা বোঝাতে good at ব্যবহার করুন।"
+    },
+    {
+      "incorrect": "I find hard to pause.",
+      "correct": "I find it hard to pause.",
+      "reasonBn": "এই বাক্যে find-এর পরে it দরকার।"
+    },
+    {
+      "incorrect": "She gave me a feedback.",
+      "correct": "She gave me some feedback.",
+      "reasonBn": "feedback অগণনীয়। পরিমাণ বোঝাতে some বা a piece of বলুন।"
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "Sara",
+      "line": "What could you bring to our study group?"
+    },
+    {
+      "speaker": "Rafi",
+      "line": "I’m good at explaining maths with everyday examples."
+    },
+    {
+      "speaker": "Sara",
+      "line": "Is there anything you’d like to practise?"
+    },
+    {
+      "speaker": "Rafi",
+      "line": "I speak too fast when I’m nervous. Could I lead a short review each week?"
+    },
+    {
+      "speaker": "Sara",
+      "line": "Sure. Would you like feedback on your pace?"
+    },
+    {
+      "speaker": "Rafi",
+      "line": "Yes, please. Let me know if I rush through a step."
+    }
+  ],
+  "practice": [
+    {
+      "title": "Name a Strength",
+      "instructionBn": "বন্ধুকে তিনটি ইংরেজি বাক্যে আপনার একটি দক্ষতার কথা বলুন। কী পারেন, কাকে সাহায্য করেছেন আর কী ফল হয়েছে তা উল্লেখ করুন।"
+    },
+    {
+      "title": "Make It Specific",
+      "instructionBn": "“I’m bad at English” কথাটি বদলে দুটি নির্দিষ্ট বাক্য বলুন। কোন কাজটি কঠিন লাগে আর কখন সমস্যাটি হয়, তা ৩০ সেকেন্ডে সহপাঠীকে বোঝান।"
+    },
+    {
+      "title": "Explain and Pause",
+      "instructionBn": "বন্ধুকে এক মিনিটে পরিচিত কোনো কাজ তিনটি ধাপে বুঝিয়ে বলুন। প্রতি ধাপের পর একটু থামুন। শেষে বন্ধুকে নিজের ভাষায় ধাপগুলো বলতে বলুন।"
+    },
+    {
+      "title": "Try the Feedback",
+      "instructionBn": "বন্ধুর কাছে আপনার বলার গতি নিয়ে একটি পরামর্শ চান। পরামর্শটি কাজে লাগিয়ে একই বিষয় আবার ৩০ সেকেন্ড ধরে বলুন। এবার কী বদলেছে তা বন্ধুকে জিজ্ঞেস করুন।"
+    },
+    {
+      "title": "Study Group Interview",
+      "instructionBn": "বন্ধুকে পড়ার দলের সদস্যের ভূমিকায় রাখুন। দুই মিনিটের সাক্ষাৎকারে আপনার একটি শক্তি ও একটি দুর্বলতার উদাহরণ দিন। আগামী চার সপ্তাহে কী অনুশীলন করবেন এবং উন্নতি কীভাবে বুঝবেন তা বলুন।"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "skill-01",
+      "statement": "I can name a strength and explain how it helps someone."
+    },
+    {
+      "id": "skill-02",
+      "statement": "I can describe a weakness in a specific situation."
+    },
+    {
+      "id": "skill-03",
+      "statement": "I can explain how a difficulty affects other people."
+    },
+    {
+      "id": "skill-04",
+      "statement": "I can ask for feedback on my speaking."
+    },
+    {
+      "id": "skill-05",
+      "statement": "I can describe a change I made after receiving feedback."
+    },
+    {
+      "id": "skill-06",
+      "statement": "I can set a practice goal and explain how I will check my progress."
+    }
+  ],
+  "finalGoal": [
+    "Take part in a two-minute interview for a study group without using a script. Spend the first minute describing a strength. Explain what you did, who it helped and what happened afterwards.",
+    "In the second minute, describe one difficulty and its effect. Say what you’ll practise, how often you’ll do it and how you’ll check your progress.",
+    "Ask your partner to name the strength and the next step they heard. If either is unclear, try that part again with a more specific example."
+  ],
+  "partChallenge": {
+    "title": "Five minutes about me",
+    "minutes": [
+      "Introduce yourself to a new classmate. Give your full name, spell it and explain what you prefer to be called.",
+      "Share your age and birthday, using real or invented details. Tell a short birthday story.",
+      "Describe your hometown and a place that reminds you of your childhood.",
+      "Choose two personality traits. Describe a moment when one of them surprised a friend.",
+      "Give an example of a strength, explain a difficulty and name one step you’ll take to improve. Finish with a question for your listener."
+    ]
+  }
+}

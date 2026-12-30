@@ -1,0 +1,1286 @@
+{
+  "parts": [
+    {
+      "id": "01",
+      "title": "Personal Life & Introduction",
+      "categories": [
+        {
+          "id": "01",
+          "title": "Personal Life & Introduction",
+          "topics": [
+            {
+              "id": "001",
+              "title": "Introducing Myself",
+              "status": "published"
+            },
+            {
+              "id": "002",
+              "title": "My Full Name and Identity",
+              "status": "published"
+            },
+            {
+              "id": "003",
+              "title": "My Age and Birthday",
+              "status": "published"
+            },
+            {
+              "id": "004",
+              "title": "My Hometown",
+              "status": "published"
+            },
+            {
+              "id": "005",
+              "title": "My Personality and Characteristics",
+              "status": "published"
+            },
+            {
+              "id": "006",
+              "title": "My Strengths and Weaknesses",
+              "status": "published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Family & Social Relationships",
+      "categories": [
+        {
+          "id": "02",
+          "title": "Family & Relatives",
+          "topics": [
+            {
+              "id": "007",
+              "title": "My Family",
+              "status": "draft"
+            },
+            {
+              "id": "008",
+              "title": "My Father",
+              "status": "draft"
+            },
+            {
+              "id": "009",
+              "title": "My Mother",
+              "status": "draft"
+            },
+            {
+              "id": "010",
+              "title": "My Brothers and Sisters",
+              "status": "draft"
+            },
+            {
+              "id": "011",
+              "title": "My Grandparents",
+              "status": "draft"
+            },
+            {
+              "id": "012",
+              "title": "My Favourite Relative",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "03",
+          "title": "Friends & Relationships",
+          "topics": [
+            {
+              "id": "013",
+              "title": "My Best Friend",
+              "status": "draft"
+            },
+            {
+              "id": "014",
+              "title": "My Childhood Friends",
+              "status": "draft"
+            },
+            {
+              "id": "015",
+              "title": "My School Friends",
+              "status": "draft"
+            },
+            {
+              "id": "016",
+              "title": "Qualities of a Good Friend",
+              "status": "draft"
+            },
+            {
+              "id": "017",
+              "title": "Friendship and Trust",
+              "status": "draft"
+            },
+            {
+              "id": "018",
+              "title": "How I Spend Time with Friends",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "04",
+          "title": "Home & Living",
+          "topics": [
+            {
+              "id": "019",
+              "title": "My Home",
+              "status": "draft"
+            },
+            {
+              "id": "020",
+              "title": "My Bedroom",
+              "status": "draft"
+            },
+            {
+              "id": "021",
+              "title": "My Favourite Room",
+              "status": "draft"
+            },
+            {
+              "id": "022",
+              "title": "My Study Room",
+              "status": "draft"
+            },
+            {
+              "id": "023",
+              "title": "My Village Home",
+              "status": "draft"
+            },
+            {
+              "id": "024",
+              "title": "My Dream House",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Daily Life & Education",
+      "categories": [
+        {
+          "id": "05",
+          "title": "Daily Routine & Habits",
+          "topics": [
+            {
+              "id": "025",
+              "title": "My Daily Routine",
+              "status": "draft"
+            },
+            {
+              "id": "026",
+              "title": "My Morning Routine",
+              "status": "draft"
+            },
+            {
+              "id": "027",
+              "title": "My Evening Routine",
+              "status": "draft"
+            },
+            {
+              "id": "028",
+              "title": "My Weekend Activities",
+              "status": "draft"
+            },
+            {
+              "id": "029",
+              "title": "My Good Habits",
+              "status": "draft"
+            },
+            {
+              "id": "030",
+              "title": "My Bad Habits",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "06",
+          "title": "School & Education",
+          "topics": [
+            {
+              "id": "031",
+              "title": "My School",
+              "status": "draft"
+            },
+            {
+              "id": "032",
+              "title": "My College",
+              "status": "draft"
+            },
+            {
+              "id": "033",
+              "title": "My Favourite Subject",
+              "status": "draft"
+            },
+            {
+              "id": "034",
+              "title": "My Educational Journey",
+              "status": "draft"
+            },
+            {
+              "id": "035",
+              "title": "Importance of Education",
+              "status": "draft"
+            },
+            {
+              "id": "036",
+              "title": "My Study Plan",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "07",
+          "title": "Classroom & Learning",
+          "topics": [
+            {
+              "id": "037",
+              "title": "My Classroom",
+              "status": "draft"
+            },
+            {
+              "id": "038",
+              "title": "My Classroom Activities",
+              "status": "draft"
+            },
+            {
+              "id": "039",
+              "title": "My Favourite Lesson",
+              "status": "draft"
+            },
+            {
+              "id": "040",
+              "title": "Online Learning",
+              "status": "draft"
+            },
+            {
+              "id": "041",
+              "title": "Group Study",
+              "status": "draft"
+            },
+            {
+              "id": "042",
+              "title": "How I Prepare for Exams",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "08",
+          "title": "Teachers & Students",
+          "topics": [
+            {
+              "id": "043",
+              "title": "My Favourite Teacher",
+              "status": "draft"
+            },
+            {
+              "id": "044",
+              "title": "Qualities of a Good Teacher",
+              "status": "draft"
+            },
+            {
+              "id": "045",
+              "title": "Responsibilities of a Student",
+              "status": "draft"
+            },
+            {
+              "id": "046",
+              "title": "My Relationship with Teachers",
+              "status": "draft"
+            },
+            {
+              "id": "047",
+              "title": "A Memorable Teacher",
+              "status": "draft"
+            },
+            {
+              "id": "048",
+              "title": "An Ideal Student",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Interests & Everyday Experiences",
+      "categories": [
+        {
+          "id": "09",
+          "title": "Hobbies & Interests",
+          "topics": [
+            {
+              "id": "049",
+              "title": "My Favourite Hobby",
+              "status": "draft"
+            },
+            {
+              "id": "050",
+              "title": "Reading Books",
+              "status": "draft"
+            },
+            {
+              "id": "051",
+              "title": "Gardening",
+              "status": "draft"
+            },
+            {
+              "id": "052",
+              "title": "Listening to Music",
+              "status": "draft"
+            },
+            {
+              "id": "053",
+              "title": "Watching Movies",
+              "status": "draft"
+            },
+            {
+              "id": "054",
+              "title": "Learning New Skills",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "title": "Food & Drinks",
+          "topics": [
+            {
+              "id": "055",
+              "title": "My Favourite Food",
+              "status": "draft"
+            },
+            {
+              "id": "056",
+              "title": "My Favourite Drink",
+              "status": "draft"
+            },
+            {
+              "id": "057",
+              "title": "My Daily Meals",
+              "status": "draft"
+            },
+            {
+              "id": "058",
+              "title": "Traditional Bangladeshi Food",
+              "status": "draft"
+            },
+            {
+              "id": "059",
+              "title": "Street Food in Bangladesh",
+              "status": "draft"
+            },
+            {
+              "id": "060",
+              "title": "Healthy Food and Junk Food",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "title": "Fruits & Vegetables",
+          "topics": [
+            {
+              "id": "061",
+              "title": "My Favourite Fruit",
+              "status": "draft"
+            },
+            {
+              "id": "062",
+              "title": "My Favourite Vegetable",
+              "status": "draft"
+            },
+            {
+              "id": "063",
+              "title": "Seasonal Fruits in Bangladesh",
+              "status": "draft"
+            },
+            {
+              "id": "064",
+              "title": "Importance of Eating Fruits",
+              "status": "draft"
+            },
+            {
+              "id": "065",
+              "title": "Growing Vegetables at Home",
+              "status": "draft"
+            },
+            {
+              "id": "066",
+              "title": "A Visit to a Vegetable Market",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "12",
+          "title": "Animals & Birds",
+          "topics": [
+            {
+              "id": "067",
+              "title": "My Favourite Animal",
+              "status": "draft"
+            },
+            {
+              "id": "068",
+              "title": "My Favourite Bird",
+              "status": "draft"
+            },
+            {
+              "id": "069",
+              "title": "Domestic Animals",
+              "status": "draft"
+            },
+            {
+              "id": "070",
+              "title": "Wild Animals",
+              "status": "draft"
+            },
+            {
+              "id": "071",
+              "title": "Pet Animals",
+              "status": "draft"
+            },
+            {
+              "id": "072",
+              "title": "Protecting Animals and Birds",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Nature & Culture",
+      "categories": [
+        {
+          "id": "13",
+          "title": "Nature & Environment",
+          "topics": [
+            {
+              "id": "073",
+              "title": "The Beauty of Nature",
+              "status": "draft"
+            },
+            {
+              "id": "074",
+              "title": "My Favourite Tree",
+              "status": "draft"
+            },
+            {
+              "id": "075",
+              "title": "Rivers of Bangladesh",
+              "status": "draft"
+            },
+            {
+              "id": "076",
+              "title": "Environmental Pollution",
+              "status": "draft"
+            },
+            {
+              "id": "077",
+              "title": "Climate Change",
+              "status": "draft"
+            },
+            {
+              "id": "078",
+              "title": "How to Protect the Environment",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "14",
+          "title": "Weather & Seasons",
+          "topics": [
+            {
+              "id": "079",
+              "title": "My Favourite Season",
+              "status": "draft"
+            },
+            {
+              "id": "080",
+              "title": "Summer in Bangladesh",
+              "status": "draft"
+            },
+            {
+              "id": "081",
+              "title": "Rainy Season",
+              "status": "draft"
+            },
+            {
+              "id": "082",
+              "title": "Winter in Bangladesh",
+              "status": "draft"
+            },
+            {
+              "id": "083",
+              "title": "A Rainy Day",
+              "status": "draft"
+            },
+            {
+              "id": "084",
+              "title": "A Beautiful Spring Morning",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "title": "Festivals & Celebrations",
+          "topics": [
+            {
+              "id": "085",
+              "title": "My Favourite Festival",
+              "status": "draft"
+            },
+            {
+              "id": "086",
+              "title": "Eid-ul-Fitr",
+              "status": "draft"
+            },
+            {
+              "id": "087",
+              "title": "Eid-ul-Adha",
+              "status": "draft"
+            },
+            {
+              "id": "088",
+              "title": "Pohela Boishakh",
+              "status": "draft"
+            },
+            {
+              "id": "089",
+              "title": "My Birthday Celebration",
+              "status": "draft"
+            },
+            {
+              "id": "090",
+              "title": "A Wedding Ceremony",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Places & Travel",
+      "categories": [
+        {
+          "id": "16",
+          "title": "Places & Locations",
+          "topics": [
+            {
+              "id": "091",
+              "title": "My Hometown",
+              "status": "draft"
+            },
+            {
+              "id": "092",
+              "title": "My Village",
+              "status": "draft"
+            },
+            {
+              "id": "093",
+              "title": "My City",
+              "status": "draft"
+            },
+            {
+              "id": "094",
+              "title": "My Favourite Place",
+              "status": "draft"
+            },
+            {
+              "id": "095",
+              "title": "A Visit to a Park",
+              "status": "draft"
+            },
+            {
+              "id": "096",
+              "title": "A Visit to a Historical Place",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "17",
+          "title": "Travel & Transportation",
+          "topics": [
+            {
+              "id": "097",
+              "title": "My Last Journey",
+              "status": "draft"
+            },
+            {
+              "id": "098",
+              "title": "Travelling by Bus",
+              "status": "draft"
+            },
+            {
+              "id": "099",
+              "title": "Travelling by Train",
+              "status": "draft"
+            },
+            {
+              "id": "100",
+              "title": "Travelling by Boat",
+              "status": "draft"
+            },
+            {
+              "id": "101",
+              "title": "My Dream Travel Destination",
+              "status": "draft"
+            },
+            {
+              "id": "102",
+              "title": "A Memorable Family Trip",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Money, Health & Sports",
+      "categories": [
+        {
+          "id": "18",
+          "title": "Shopping & Money",
+          "topics": [
+            {
+              "id": "103",
+              "title": "My Shopping Experience",
+              "status": "draft"
+            },
+            {
+              "id": "104",
+              "title": "Visiting a Local Market",
+              "status": "draft"
+            },
+            {
+              "id": "105",
+              "title": "Shopping at a Shopping Mall",
+              "status": "draft"
+            },
+            {
+              "id": "106",
+              "title": "How I Save Money",
+              "status": "draft"
+            },
+            {
+              "id": "107",
+              "title": "Pocket Money",
+              "status": "draft"
+            },
+            {
+              "id": "108",
+              "title": "Online Shopping",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "19",
+          "title": "Health & Hygiene",
+          "topics": [
+            {
+              "id": "109",
+              "title": "My Health Habits",
+              "status": "draft"
+            },
+            {
+              "id": "110",
+              "title": "Personal Hygiene",
+              "status": "draft"
+            },
+            {
+              "id": "111",
+              "title": "Importance of Exercise",
+              "status": "draft"
+            },
+            {
+              "id": "112",
+              "title": "Healthy Lifestyle",
+              "status": "draft"
+            },
+            {
+              "id": "113",
+              "title": "Visiting a Doctor",
+              "status": "draft"
+            },
+            {
+              "id": "114",
+              "title": "Mental Health and Well-being",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "20",
+          "title": "Sports & Games",
+          "topics": [
+            {
+              "id": "115",
+              "title": "My Favourite Sport",
+              "status": "draft"
+            },
+            {
+              "id": "116",
+              "title": "Cricket in Bangladesh",
+              "status": "draft"
+            },
+            {
+              "id": "117",
+              "title": "Football",
+              "status": "draft"
+            },
+            {
+              "id": "118",
+              "title": "Indoor and Outdoor Games",
+              "status": "draft"
+            },
+            {
+              "id": "119",
+              "title": "My Favourite Player",
+              "status": "draft"
+            },
+            {
+              "id": "120",
+              "title": "Importance of Sports",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Technology & Communication",
+      "categories": [
+        {
+          "id": "21",
+          "title": "Technology & Gadgets",
+          "topics": [
+            {
+              "id": "121",
+              "title": "My Mobile Phone",
+              "status": "draft"
+            },
+            {
+              "id": "122",
+              "title": "Uses of the Internet",
+              "status": "draft"
+            },
+            {
+              "id": "123",
+              "title": "Social Media",
+              "status": "draft"
+            },
+            {
+              "id": "124",
+              "title": "Computers in Our Daily Life",
+              "status": "draft"
+            },
+            {
+              "id": "125",
+              "title": "Advantages and Disadvantages of Technology",
+              "status": "draft"
+            },
+            {
+              "id": "126",
+              "title": "Artificial Intelligence",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "22",
+          "title": "Communication & Conversation",
+          "topics": [
+            {
+              "id": "127",
+              "title": "Talking on the Phone",
+              "status": "draft"
+            },
+            {
+              "id": "128",
+              "title": "Meeting Someone for the First Time",
+              "status": "draft"
+            },
+            {
+              "id": "129",
+              "title": "Introducing Two Friends",
+              "status": "draft"
+            },
+            {
+              "id": "130",
+              "title": "Asking for Information",
+              "status": "draft"
+            },
+            {
+              "id": "131",
+              "title": "Giving Directions",
+              "status": "draft"
+            },
+            {
+              "id": "132",
+              "title": "Expressing Gratitude and Apologies",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Emotions & Future Goals",
+      "categories": [
+        {
+          "id": "23",
+          "title": "Emotions & Feelings",
+          "topics": [
+            {
+              "id": "133",
+              "title": "What Makes Me Happy?",
+              "status": "draft"
+            },
+            {
+              "id": "134",
+              "title": "What Makes Me Sad?",
+              "status": "draft"
+            },
+            {
+              "id": "135",
+              "title": "My Biggest Fear",
+              "status": "draft"
+            },
+            {
+              "id": "136",
+              "title": "How I Handle Stress",
+              "status": "draft"
+            },
+            {
+              "id": "137",
+              "title": "A Moment of Excitement",
+              "status": "draft"
+            },
+            {
+              "id": "138",
+              "title": "Expressing My Feelings",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "24",
+          "title": "Dreams & Future Goals",
+          "topics": [
+            {
+              "id": "139",
+              "title": "My Dream in Life",
+              "status": "draft"
+            },
+            {
+              "id": "140",
+              "title": "My Future Career",
+              "status": "draft"
+            },
+            {
+              "id": "141",
+              "title": "My Five-Year Plan",
+              "status": "draft"
+            },
+            {
+              "id": "142",
+              "title": "My Biggest Goal",
+              "status": "draft"
+            },
+            {
+              "id": "143",
+              "title": "My Dream Country",
+              "status": "draft"
+            },
+            {
+              "id": "144",
+              "title": "How I Plan to Achieve My Goals",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "25",
+          "title": "Jobs & Professions",
+          "topics": [
+            {
+              "id": "145",
+              "title": "My Dream Job",
+              "status": "draft"
+            },
+            {
+              "id": "146",
+              "title": "My Father's Profession",
+              "status": "draft"
+            },
+            {
+              "id": "147",
+              "title": "My Mother's Profession",
+              "status": "draft"
+            },
+            {
+              "id": "148",
+              "title": "A Teacher's Life",
+              "status": "draft"
+            },
+            {
+              "id": "149",
+              "title": "A Doctor's Life",
+              "status": "draft"
+            },
+            {
+              "id": "150",
+              "title": "Importance of Hard Work",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Society & Personal Development",
+      "categories": [
+        {
+          "id": "26",
+          "title": "Society & Community",
+          "topics": [
+            {
+              "id": "151",
+              "title": "My Community",
+              "status": "draft"
+            },
+            {
+              "id": "152",
+              "title": "Helping Others",
+              "status": "draft"
+            },
+            {
+              "id": "153",
+              "title": "Social Problems in Bangladesh",
+              "status": "draft"
+            },
+            {
+              "id": "154",
+              "title": "Importance of Community Service",
+              "status": "draft"
+            },
+            {
+              "id": "155",
+              "title": "Responsibilities of Citizens",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "27",
+          "title": "Culture & Traditions",
+          "topics": [
+            {
+              "id": "156",
+              "title": "Bangladeshi Culture",
+              "status": "draft"
+            },
+            {
+              "id": "157",
+              "title": "Traditional Clothes of Bangladesh",
+              "status": "draft"
+            },
+            {
+              "id": "158",
+              "title": "Traditional Music and Dance",
+              "status": "draft"
+            },
+            {
+              "id": "159",
+              "title": "Our National Symbols",
+              "status": "draft"
+            },
+            {
+              "id": "160",
+              "title": "Preserving Our Culture",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "28",
+          "title": "Stories & Experiences",
+          "topics": [
+            {
+              "id": "161",
+              "title": "My Most Memorable Day",
+              "status": "draft"
+            },
+            {
+              "id": "162",
+              "title": "A Funny Experience",
+              "status": "draft"
+            },
+            {
+              "id": "163",
+              "title": "An Unforgettable Journey",
+              "status": "draft"
+            },
+            {
+              "id": "164",
+              "title": "A Time I Helped Someone",
+              "status": "draft"
+            },
+            {
+              "id": "165",
+              "title": "A Lesson I Learned from Life",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "29",
+          "title": "Imagination & Creativity",
+          "topics": [
+            {
+              "id": "166",
+              "title": "If I Could Fly",
+              "status": "draft"
+            },
+            {
+              "id": "167",
+              "title": "If I Were the Prime Minister",
+              "status": "draft"
+            },
+            {
+              "id": "168",
+              "title": "If I Had a Million Taka",
+              "status": "draft"
+            },
+            {
+              "id": "169",
+              "title": "My Dream World",
+              "status": "draft"
+            },
+            {
+              "id": "170",
+              "title": "If I Could Change One Thing in the World",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Knowledge & Real-Life Communication",
+      "categories": [
+        {
+          "id": "30",
+          "title": "General Knowledge & World",
+          "topics": [
+            {
+              "id": "171",
+              "title": "My Country Bangladesh",
+              "status": "draft"
+            },
+            {
+              "id": "172",
+              "title": "The Seven Continents",
+              "status": "draft"
+            },
+            {
+              "id": "173",
+              "title": "Famous Places Around the World",
+              "status": "draft"
+            },
+            {
+              "id": "174",
+              "title": "Importance of Learning Languages",
+              "status": "draft"
+            },
+            {
+              "id": "175",
+              "title": "My Favourite Historical Personality",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "31",
+          "title": "Problem Solving & Decision Making",
+          "topics": [
+            {
+              "id": "176",
+              "title": "How I Solve Problems",
+              "status": "draft"
+            },
+            {
+              "id": "177",
+              "title": "Making Good Decisions",
+              "status": "draft"
+            },
+            {
+              "id": "178",
+              "title": "Handling Difficult Situations",
+              "status": "draft"
+            },
+            {
+              "id": "179",
+              "title": "Learning from Mistakes",
+              "status": "draft"
+            },
+            {
+              "id": "180",
+              "title": "Working Under Pressure",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "32",
+          "title": "Social Situations & Real-Life Speaking",
+          "topics": [
+            {
+              "id": "181",
+              "title": "At a Restaurant",
+              "status": "draft"
+            },
+            {
+              "id": "182",
+              "title": "At a Hospital",
+              "status": "draft"
+            },
+            {
+              "id": "183",
+              "title": "At a Railway Station",
+              "status": "draft"
+            },
+            {
+              "id": "184",
+              "title": "Asking for Help",
+              "status": "draft"
+            },
+            {
+              "id": "185",
+              "title": "Making an Appointment",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "33",
+          "title": "Describing People & Things",
+          "topics": [
+            {
+              "id": "186",
+              "title": "Describing My Best Friend",
+              "status": "draft"
+            },
+            {
+              "id": "187",
+              "title": "Describing My Favourite Object",
+              "status": "draft"
+            },
+            {
+              "id": "188",
+              "title": "Describing a Beautiful Place",
+              "status": "draft"
+            },
+            {
+              "id": "189",
+              "title": "Describing My Favourite Book",
+              "status": "draft"
+            },
+            {
+              "id": "190",
+              "title": "Describing a Person I Admire",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Opinions & Values",
+      "categories": [
+        {
+          "id": "34",
+          "title": "Opinions & Discussions",
+          "topics": [
+            {
+              "id": "191",
+              "title": "Is English Important in Our Life?",
+              "status": "draft"
+            },
+            {
+              "id": "192",
+              "title": "Online Education vs Traditional Education",
+              "status": "draft"
+            },
+            {
+              "id": "193",
+              "title": "City Life vs Village Life",
+              "status": "draft"
+            },
+            {
+              "id": "194",
+              "title": "Books vs Social Media",
+              "status": "draft"
+            },
+            {
+              "id": "195",
+              "title": "Is Technology Making Our Lives Better?",
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "id": "35",
+          "title": "Moral Values & Good Manners",
+          "topics": [
+            {
+              "id": "196",
+              "title": "Honesty Is the Best Policy",
+              "status": "draft"
+            },
+            {
+              "id": "197",
+              "title": "Respecting Others",
+              "status": "draft"
+            },
+            {
+              "id": "198",
+              "title": "Importance of Discipline",
+              "status": "draft"
+            },
+            {
+              "id": "199",
+              "title": "Kindness and Compassion",
+              "status": "draft"
+            },
+            {
+              "id": "200",
+              "title": "The Importance of Time",
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

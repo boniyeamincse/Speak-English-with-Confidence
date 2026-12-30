@@ -1,0 +1,4 @@
+interface:
+  display_name: "Speak 01 Lesson Writer"
+  short_description: "Write and check bilingual Speak 01 lessons"
+  default_prompt: "Use $speak-lesson to write the next Speak 01 lesson in the project format and verify it."

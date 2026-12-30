@@ -1,0 +1,419 @@
+{
+  "id": "003",
+  "objective": "Learn to say your age and birthday clearly, compare ages and tell a short story about a birthday you remember. Then use a date and a time to invite a friend to your next celebration.",
+  "introduction": [
+    "Imagine a classmate asks, “How old are you?” You can say, “I'm [Age] years old,” or simply, “I'm [Age].” To talk about a change in age, use turn. “I turned twenty in July. I'll turn twenty-one next July.”",
+    "When someone asks, “When's your birthday?”, the day and month are usually enough. Say “in July” for the month and “on the twelfth of July” for the exact date. You can also say “on July twelfth”.",
+    "Try saying these two sentences aloud. “I'm twelve.” “My birthday is on the twelfth.” Listen for the difference between twelve and twelfth. Use your own details or make up a birthday for practice."
+  ],
+  "levels": {
+    "easy": [
+      {
+        "question": "How old are you?",
+        "answers": {
+          "short": "I'm twenty.",
+          "natural": "I'm twenty years old. I turned twenty in July.",
+          "detailed": "I'm twenty years old. I turned twenty in July and celebrated with my grandmother over tea."
+        }
+      },
+      {
+        "question": "When's your birthday?",
+        "answers": {
+          "short": "July twelfth.",
+          "natural": "It's on the twelfth of July. My younger brother's birthday is in July too.",
+          "detailed": "My birthday is on the twelfth of July. My brother's is a week later, so we sometimes celebrate together."
+        }
+      },
+      {
+        "question": "How old will you be on your next birthday?",
+        "answers": {
+          "short": "Twenty-one.",
+          "natural": "I'll be twenty-one. My brother keeps reminding me that I'm still the older one!",
+          "detailed": "I'll turn twenty-one next July. I'm hoping to spend the day on the river with a few close friends."
+        }
+      }
+    ],
+    "medium": [
+      {
+        "question": "Are you and your brother the same age?",
+        "answers": {
+          "short": "No, I'm older.",
+          "natural": "I'm twenty and he's seventeen, so we're three years apart.",
+          "detailed": "No, I'm three years older than he is. I'm twenty and he's seventeen. Our birthdays are only a week apart, so we often share a birthday cake."
+        }
+      },
+      {
+        "question": "How do you usually spend your birthday?",
+        "answers": {
+          "short": "I spend it with family.",
+          "natural": "I have breakfast with my family and often see a friend later.",
+          "detailed": "I usually have breakfast with my family. My mother makes rice pudding, and my brother always asks for a second bowl. In the evening, I like to go for a walk with a friend."
+        }
+      },
+      {
+        "question": "Did you do anything special on your last birthday?",
+        "answers": {
+          "short": "Yes, we went out for tea.",
+          "natural": "I took my grandmother out for tea and paid the bill for a change.",
+          "detailed": "Yes, I took my grandmother out for tea. She's usually the one who treats me, so this time I paid the bill. We sat by the window and watched the rain."
+        }
+      }
+    ],
+    "advanced": [
+      {
+        "question": "Can you tell me about a birthday that didn't go as planned?",
+        "answers": {
+          "short": "Our picnic got rained out.",
+          "natural": "It poured on my eighteenth birthday, so we had our picnic indoors.",
+          "detailed": "On my eighteenth birthday, my cousins and I planned a picnic by the river. Just as we were leaving, it started pouring. We spread the picnic mat on the living room floor instead. My little cousin drew a river on a long sheet of paper and put it beside us. I still have a photo of us eating sandwiches by our paper river."
+        }
+      },
+      {
+        "question": "Has the way you celebrate your birthday changed over the years?",
+        "answers": {
+          "short": "Yes, I like smaller celebrations now.",
+          "natural": "I used to love big parties. Now I'd rather have tea with someone close.",
+          "detailed": "When I was little, I wanted a big party. I used to count the guests and wonder how many presents I'd get. These days, I'd rather spend time with one or two people. Over tea on my last birthday, my grandmother told me about her first day at school. I'd never heard that story before. That's the part of the day I remember best."
+        }
+      },
+      {
+        "question": "What would you like to do for your next birthday, and how would you invite a friend?",
+        "answers": {
+          "short": "I'd invite a friend on a ferry trip.",
+          "natural": "I'd say, “Are you free on July twelfth? Come on a birthday ferry trip with us!”",
+          "detailed": "I'd like to take the ferry across the river with a few friends. We could have lunch on the other side and come back before sunset. I'd call my friend Rafi and say, “I'm turning twenty-one on the twelfth of July. Are you free that afternoon? We're planning a short ferry trip, and I'd love you to come along.”"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "Age",
+      "meaningBn": "বয়স",
+      "definitionEn": "The number of years someone has lived.",
+      "example": "My brother and I are close in age."
+    },
+    {
+      "word": "Birthday",
+      "meaningBn": "জন্মদিন",
+      "definitionEn": "The day each year when you mark the date you were born.",
+      "example": "My birthday is in July."
+    },
+    {
+      "word": "Turn",
+      "meaningBn": "নির্দিষ্ট বয়স পূর্ণ হওয়া",
+      "definitionEn": "To reach a particular age.",
+      "example": "I turn twenty-one next year."
+    },
+    {
+      "word": "Month",
+      "meaningBn": "মাস",
+      "example": "July is my favourite month."
+    },
+    {
+      "word": "Date",
+      "meaningBn": "তারিখ",
+      "definitionEn": "A particular day of a month or year.",
+      "example": "Let's pick a date for the party."
+    },
+    {
+      "word": "Twelfth",
+      "meaningBn": "দ্বাদশ বা তারিখের ক্ষেত্রে বারোই",
+      "example": "My birthday is on the twelfth."
+    },
+    {
+      "word": "Younger",
+      "meaningBn": "বয়সে ছোট",
+      "example": "My brother is younger than me."
+    },
+    {
+      "word": "Older",
+      "meaningBn": "বয়সে বড়",
+      "example": "I'm three years older than him."
+    },
+    {
+      "word": "Apart",
+      "meaningBn": "ব্যবধানে",
+      "definitionEn": "Separated by a period of time or a distance.",
+      "example": "Our birthdays are a week apart."
+    },
+    {
+      "word": "Share",
+      "meaningBn": "ভাগ করে নেওয়া",
+      "example": "We share a cake."
+    },
+    {
+      "word": "Usually",
+      "meaningBn": "সাধারণত",
+      "example": "We usually eat together."
+    },
+    {
+      "word": "Rice pudding",
+      "meaningBn": "পায়েস",
+      "example": "My mother makes rice pudding."
+    },
+    {
+      "word": "Bowl",
+      "meaningBn": "বাটি",
+      "example": "Would you like another bowl?"
+    },
+    {
+      "word": "Treat",
+      "meaningBn": "নিজের খরচে কাউকে খাওয়ানো",
+      "definitionEn": "To pay for something enjoyable for someone else.",
+      "example": "Let me treat you to tea."
+    },
+    {
+      "word": "Bill",
+      "meaningBn": "খাবারের বিল",
+      "example": "I'll pay the bill."
+    },
+    {
+      "word": "Cousin",
+      "meaningBn": "চাচাতো, মামাতো, খালাতো বা ফুফাতো ভাই বা বোন",
+      "example": "My cousin brought a camera."
+    },
+    {
+      "word": "Picnic",
+      "meaningBn": "বনভোজন",
+      "example": "We had a picnic indoors."
+    },
+    {
+      "word": "Pour",
+      "meaningBn": "মুষলধারে বৃষ্টি হওয়া",
+      "definitionEn": "To rain very heavily.",
+      "example": "It began to pour after lunch."
+    },
+    {
+      "word": "Spread",
+      "meaningBn": "বিছিয়ে দেওয়া",
+      "example": "We spread a mat on the floor."
+    },
+    {
+      "word": "Mat",
+      "meaningBn": "মাদুর",
+      "example": "Please sit on the mat."
+    },
+    {
+      "word": "Instead",
+      "meaningBn": "তার বদলে",
+      "example": "Let's meet at home instead."
+    },
+    {
+      "word": "Celebrate",
+      "meaningBn": "উদ্‌যাপন করা",
+      "definitionEn": "To do something special to mark a happy occasion.",
+      "example": "How do you celebrate your birthday?"
+    },
+    {
+      "word": "Guest",
+      "meaningBn": "অতিথি",
+      "example": "Each guest brought a snack."
+    },
+    {
+      "word": "Present",
+      "meaningBn": "উপহার",
+      "example": "I made a present for my brother."
+    },
+    {
+      "word": "Remember",
+      "meaningBn": "মনে রাখা",
+      "example": "I remember my first party."
+    },
+    {
+      "word": "Invite",
+      "meaningBn": "আমন্ত্রণ জানানো",
+      "definitionEn": "To ask someone to join you for an activity or event.",
+      "example": "I'd like to invite Rafi."
+    },
+    {
+      "word": "Ferry",
+      "meaningBn": "ফেরি বা পারাপারের নৌযান",
+      "definitionEn": "A boat that carries people or vehicles across water.",
+      "example": "We caught the afternoon ferry."
+    },
+    {
+      "word": "Sunset",
+      "meaningBn": "সূর্যাস্ত",
+      "example": "We got home before sunset."
+    },
+    {
+      "word": "Afternoon",
+      "meaningBn": "দুপুরের পরের সময়",
+      "example": "See you tomorrow afternoon."
+    },
+    {
+      "word": "Free",
+      "meaningBn": "সময় আছে এমন বা ব্যস্ত নন",
+      "example": "Are you free on Friday?"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "How old are you?",
+      "meaningBn": "আপনার বয়স কত?"
+    },
+    {
+      "phrase": "I'm twenty years old.",
+      "meaningBn": "আমার বয়স বিশ বছর।"
+    },
+    {
+      "phrase": "I turned twenty in July.",
+      "meaningBn": "জুলাই মাসে আমার বিশ বছর পূর্ণ হয়েছে।"
+    },
+    {
+      "phrase": "I'll be twenty-one next July.",
+      "meaningBn": "আগামী জুলাইয়ে আমার বয়স একুশ হবে।"
+    },
+    {
+      "phrase": "When's your birthday?",
+      "meaningBn": "আপনার জন্মদিন কবে?"
+    },
+    {
+      "phrase": "It's on the twelfth of July.",
+      "meaningBn": "আমার জন্মদিন বারোই জুলাই।"
+    },
+    {
+      "phrase": "I'm three years older than my brother.",
+      "meaningBn": "আমি আমার ভাইয়ের চেয়ে তিন বছরের বড়।"
+    },
+    {
+      "phrase": "Our birthdays are a week apart.",
+      "meaningBn": "আমাদের জন্মদিনের ব্যবধান এক সপ্তাহ।"
+    },
+    {
+      "phrase": "How do you usually spend your birthday?",
+      "meaningBn": "আপনি সাধারণত জন্মদিন কীভাবে কাটান?"
+    },
+    {
+      "phrase": "On my last birthday, I…",
+      "meaningBn": "গত জন্মদিনে আমি…"
+    },
+    {
+      "phrase": "When I was little, I used to…",
+      "meaningBn": "ছোটবেলায় আমি প্রায়ই … করতাম।"
+    },
+    {
+      "phrase": "I'd rather spend time with…",
+      "meaningBn": "আমি বরং …-এর সঙ্গে সময় কাটাতে চাই।"
+    },
+    {
+      "phrase": "Are you free that afternoon?",
+      "meaningBn": "সেদিন বিকেলে আপনার সময় হবে?"
+    },
+    {
+      "phrase": "I'd love you to come along.",
+      "meaningBn": "আপনিও সঙ্গে এলে আমার খুব ভালো লাগবে।"
+    }
+  ],
+  "structures": [
+    {
+      "pattern": "I’m + number + years old",
+      "example": "I’m twenty years old."
+    },
+    {
+      "pattern": "My birthday is on + date",
+      "example": "My birthday is on the twelfth of July."
+    },
+    {
+      "pattern": "I’m + number + years older than + person",
+      "example": "I’m three years older than my brother."
+    }
+  ],
+  "mistakes": [
+    {
+      "incorrect": "I have twenty years old.",
+      "correct": "I’m twenty years old.",
+      "reasonBn": "ইংরেজিতে বয়স বলার সময় I am ব্যবহার করুন।"
+    },
+    {
+      "incorrect": "My birthday is in July twelfth.",
+      "correct": "My birthday is on July twelfth.",
+      "reasonBn": "নির্দিষ্ট তারিখের আগে on বসে। শুধু মাস বললে in বসে।"
+    },
+    {
+      "incorrect": "I'm older then him.",
+      "correct": "I'm older than him.",
+      "reasonBn": "তুলনা বোঝাতে than ব্যবহার করুন।"
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "Rafi",
+      "line": "When’s your birthday?"
+    },
+    {
+      "speaker": "Nila",
+      "line": "It’s on the twelfth of July. I’ll be twenty-one."
+    },
+    {
+      "speaker": "Rafi",
+      "line": "Have you made any plans?"
+    },
+    {
+      "speaker": "Nila",
+      "line": "We’re taking a ferry ride. Are you free that afternoon?"
+    },
+    {
+      "speaker": "Rafi",
+      "line": "Yes! What time should I be there?"
+    },
+    {
+      "speaker": "Nila",
+      "line": "Let’s meet at the ferry terminal at three."
+    }
+  ],
+  "practice": [
+    {
+      "title": "Say Your Age",
+      "instructionBn": "একজন সহপাঠীকে তিনটি ইংরেজি বাক্যে বলুন আপনার বর্তমান বয়স কত, গত জন্মদিনে কত বছর পূর্ণ হয়েছে এবং আগামী জন্মদিনে বয়স কত হবে। চাইলে কাল্পনিক বয়স ব্যবহার করুন।"
+    },
+    {
+      "title": "Get the Date Right",
+      "instructionBn": "বন্ধুকে প্রথমে শুধু জন্মদিনের মাস বলুন। এরপর দিন ও মাস একসঙ্গে বলুন। বন্ধুকে তারিখটি লিখে পড়ে শোনাতে বলুন। ভূমিকা বদলে আরেকবার অনুশীলন করুন।"
+    },
+    {
+      "title": "Compare Ages",
+      "instructionBn": "ধরুন আপনার বয়স ২০ আর আপনার ভাইয়ের বয়স ১৭। একজন বন্ধুকে দুটি বাক্যে বয়সের পার্থক্য বোঝান। একবার “older than” এবং আরেকবার “younger than” ব্যবহার করুন।"
+    },
+    {
+      "title": "Tell a Birthday Story",
+      "instructionBn": "এক মিনিটে বন্ধুকে আপনার নিজের বা পরিচিত কারও জন্মদিনের একটি ঘটনা বলুন। কোথায় ছিলেন, কী ঘটেছিল এবং কেন ঘটনাটি মনে আছে তা বলুন। চাইলে গল্প বানিয়ে বলতে পারেন।"
+    },
+    {
+      "title": "Invite a Friend",
+      "instructionBn": "বন্ধুকে ফোন করার অভিনয় করুন। ৩০ সেকেন্ডে জন্মদিনের তারিখ, দেখা করার সময় ও জায়গা বলুন। বন্ধুর সময় হবে কি না জিজ্ঞেস করুন। তিনি ব্যস্ত থাকলে অন্য একটি সময় প্রস্তাব করুন।"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "skill-01",
+      "statement": "I can say how old I am and how old I will be on my next birthday."
+    },
+    {
+      "id": "skill-02",
+      "statement": "I can say the day and month of my birthday."
+    },
+    {
+      "id": "skill-03",
+      "statement": "I can compare two ages using “older than” and “younger than”."
+    },
+    {
+      "id": "skill-04",
+      "statement": "I can describe how I usually spend my birthday."
+    },
+    {
+      "id": "skill-05",
+      "statement": "I can tell a birthday story in the past tense without reading."
+    },
+    {
+      "id": "skill-06",
+      "statement": "I can invite a friend and check whether they are free."
+    }
+  ],
+  "finalGoal": [
+    "Have a two-minute conversation with a partner without reading a script. Start with your age and birthday. Ask when your partner’s birthday is and compare your ages using real or invented details.",
+    "Spend about a minute telling a birthday story. Explain what you planned, what actually happened and which moment you remember best.",
+    "Finish by inviting your partner to your next birthday celebration. Agree on a time and place, then ask your partner to repeat the date so you can check that you both heard it correctly."
+  ]
+}
